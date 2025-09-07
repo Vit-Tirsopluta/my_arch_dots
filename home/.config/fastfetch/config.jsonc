@@ -1,0 +1,68 @@
+{
+  "logo": {
+    "source": "/home/archu5er/pictures/archy.png"
+  },
+  "display": {
+    "separator": " : "
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "\u001b[36m I use Arch BTW :)"
+    },
+    {
+      "type": "custom",
+      "format": "┌─────────────────────────────────────────────────┐"
+    },
+    {
+      "type": "title",
+      "key": "   User"
+    },
+    {
+      "type": "os",
+      "key": "   OS",
+      "keyColor": "red"
+    },
+    {
+      "type": "kernel",
+      "key": "   Kernel",
+      "keyColor": "red"
+    },
+    {
+      "type": "display",
+      "key": "  󰍹 Display",
+      "keyColor": "green"
+    },
+    {
+      "type": "wm",
+      "key": "   WM",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "terminal",
+      "key": "   Terminal",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "cpu",
+      "format": "{1}",
+      "key": "   CPU",
+      "keyColor": "blue"
+    },
+    {
+      "type": "gpu",
+      "key": "   GPU",
+      "keyColor": "blue"
+    },
+    {
+      "type": "memory",
+      "key": "   Memory",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "custom",
+      "format": "└───────────────────────────────────────────────┘"
+    },
+    "break"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+    "checksum": "7f0e8c5e81e0cf21e6b732413f7d1f03",
+    "wallpaper": "/home/archu5er/wallpapers/wallhaven-eomoew_2560x1440.png",
+    "alpha": "100",
+    "special": {
+        "background": "#1c1c23",
+        "foreground": "#c6c6c8",
+        "cursor": "#c6c6c8"
+    },
+    "colors": {
+        "color0": "#1c1c23",
+        "color1": "#555767",
+        "color2": "#605e69",
+        "color3": "#6d6f7b",
+        "color4": "#7e7f8a",
+        "color5": "#878a93",
+        "color6": "#8e9098",
+        "color7": "#94949f",
+        "color8": "#626278",
+        "color9": "#72748A",
+        "color10": "#817E8C",
+        "color11": "#9294A4",
+        "color12": "#A8AAB8",
+        "color13": "#B5B8C5",
+        "color14": "#BEC1CB",
+        "color15": "#c6c6c8"
+    }
+}

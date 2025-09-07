@@ -1,0 +1,28 @@
+{
+    "checksum": "6f2f68671ec857f0b11b8bd2c7302614",
+    "wallpaper": "/home/archu5er/.config/hypr/.cache/current_wallpaper.png",
+    "alpha": "100",
+    "special": {
+        "background": "#10210e",
+        "foreground": "#c3c7c2",
+        "cursor": "#c3c7c2"
+    },
+    "colors": {
+        "color0": "#10210e",
+        "color1": "#8F7344",
+        "color2": "#728741",
+        "color3": "#9B9928",
+        "color4": "#A7965E",
+        "color5": "#CEB961",
+        "color6": "#64918D",
+        "color7": "#c3c7c2",
+        "color8": "#5f725d",
+        "color9": "#8F7344",
+        "color10": "#728741",
+        "color11": "#9B9928",
+        "color12": "#A7965E",
+        "color13": "#CEB961",
+        "color14": "#64918D",
+        "color15": "#c3c7c2"
+    }
+}

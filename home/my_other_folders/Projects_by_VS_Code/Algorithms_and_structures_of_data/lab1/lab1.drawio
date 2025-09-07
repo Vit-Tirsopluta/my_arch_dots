@@ -1,0 +1,478 @@
+<mxfile host="65bd71144e">
+    <diagram id="78D_tj_VD7BvnINSIEiW" name="Page-1">
+        <mxGraphModel dx="858" dy="489" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Початок&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="55" y="30" width="90" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="" style="endArrow=classic;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="2" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="95" y="210" as="sourcePoint"/>
+                        <mxPoint x="100" y="100" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="5" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="4" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="99.66666666666674" y="180" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="4" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Завдання 1&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="100" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="110" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="7" target="109" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Завдання 2&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="260" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="100" y="420" as="targetPoint"/>
+                        <mxPoint x="100" y="400" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="13" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Кінець&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="55" y="420" width="90" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="100" as="targetPoint"/>
+                        <mxPoint x="350" y="80" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="17" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="16" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="170" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="16" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;min&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;max&lt;/span&gt; &lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt; &lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;[&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="295" y="100" width="110" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="43" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="340" y="720" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="560" y="185"/>
+                            <mxPoint x="560" y="700"/>
+                            <mxPoint x="340" y="700"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="18" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i= i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="245" y="170" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="20" target="21" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="&lt;img alt=&quot;&quot; src=&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARYAAAAtCAYAAABrh0SVAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABS0SURBVHhe7Z0JtFfTF8dPGTJnzBSZkqFkKMkUmadaaYWIPFNFhoWEZYiUTJllRUKGDJEhGUJmIrOIzDKUmYhw/vuzu+e5v/vu9Hvv/p7X+p/vWnf9fu/ce8/ZZ+999nTOrxpZgfHw8PAoEI2DTw8PD4/C4A2Lh4dH4fCGxcPDo3B4w+Lh4VE4vGHx8PAoHN6weHh4FA5vWDw8PAqHNyweHh6FwxsWDw+PwuENi4eHR+HwhqWewC8n3OWxYMPLMRv+t0L1gHnz5pnnnnvO/Pzzz2abbbYxK6ywQnDHY0HDL7/8Yp5++mn9vv3225ull15av3uUwhuWCgP2PvbYY+aNN94wL7zwgpk7d6654447vEIugPjrr7/M4MGDzfTp0827775rWrZsaW688Uaz5JJLmkaNGgVPeQCfCtUDNt54Y3PCCSeYM88803zzzTdmzpw5qaH033//rUr8zz//BC31C2hj/D///FM/o7Q6+hYkwMs//vjD/Pjjj7FzyoPvvvvO7LTTTmpMRo4caaZNm2Y+/vjj4G48GoIsoYFP950IutLwhqXCwJOtvvrq+kkqtO+++2oqlOThUMK3335blZewO4raLIi8oG8W36uvvmouueQSNYaXXnqpmTp1qvn999+Dp4xGX/fee6+ZPXt2RekpCj/99JN56qmnzIknnmg6dOhgPvzww+BOeWjWrJnZbrvtzGKLLWZatGhhVlllFbPwwgsHd2viv5QlBgQj+uSTT5rRo0erkwAfffSRuf/++83XX39dWWMnk/OoMETIdty4cbZt27a2e/fuVhQ9uFMKUUQrSmiHDRtmRRGD1vkQJbC//fabFWXR75WAKJ8dMWKEXX755e1CCy1kGzdurJ/LLbecveiii5Q+wOebb75pe/fubb/88suK0VMUZs6caSX9tE2bNrXLLrusfeedd1QmdcGUKVNsv379rBjioKUUWbLkPTHMFeEdfT7yyCO2Xbt2VtI0u/fee1txanoPusQx2AMPPFD5Ulc+JMEblnoCAp08ebIKW7xnDYHy99ixY23Pnj2teJMaCicht5WUykr0YyW/r4hCiHez66+/vh00aJCdOHGiveeee2y3bt3sIossootSPJ2VMFqfxQhB71577dXgjQu0wdPWrVsXYlgw8Nddd50uzDhkyRLHIpGrXWaZZZTHzmAXBegaP368HThwoF100UVLDAtgvAcffNDuvvvudvr06UFrsfCGpR4h6YR6/ieeeKJEsfmOgNu0aWNffvnlWEVDma+88ko7ePBgO2fOnFwLmX7zLiDGpG+MB0aDv7lmzZplO3furJHLfvvtp2MDxsfr4vn69+9vf/31V23PC/rOS1sR+Pbbb2379u3rbFjmzp1rR40aZd966y2dgzO0DnlkyTsTJkywkmrar776qnBZ0h/jvvLKKzrfqGHhPvpE9NynTx/Vy6Lxf1tjkblrjkkhSwSWmO/Szn2e4/kkhPviO++5MWRxao5NjUW8u1lnnXVKaizUL4YOHWok5TDrrruukUUc3PkX5PVHH320Oe2008ziiy+euQvB2A888IC55pprchdat9xyS7PLLrsYiVCUBi5Ji8wpp5yi41N4Zo6A8akviGEx4nXN448/nsqfMNgZu/DCC83DDz+c+50iEMczJyMnMz6RIVcY3KP+JJGK+fzzz42kgmbMmDFaw+CeQx5ZwjeJFow4GbPyyisXLkv6kzTWNGnSRD+j4D46dOyxx5pJkybprmV4DkUg13Yzj1D8+eyzz4x4JrPGGmso0RSAKESifPUNGPz999+bL774QgWeBLHYZoMNNigRHouDuaAcn3zyic6lY8eOunsjoaM+w5zZvWFbUbyTjtW8eXOz+eabm7XXXlsXH0ARKWK++OKLWhSU8Nast956StPOO++snxQNwWqrrWa6du1qNtlkk2p6GEc8qNl1113N/vvvb84//3xdxA7M080VwwTv2d7MAguDAixboygkc0xDWA3CvKKdPihabr311ubWW281Sy21VPU9+NepUye9f8MNN2SOAzCyGCTm3K9fv9QCaBTMi/eRn3jdErrDQI4bbbSRLiDAjs6ee+5p3n//fT1TJCmfGgF2dcSzq45suummWrh+/vnnVa932203lRmLEzm/9NJLKh+3uOn7jDPOMG3bttVnsmQJ7bxLMZnC6oorrphr7TD2xRdfnFuWwNGyww47qG7fdtttNY44QMeOO+6o8pTUSHW3MAgBqZBJWRGKPfTQQ614Myse0x555JFWmGbXXHNN++ijjwZPpoN+hLG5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&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="245" y="220" width="210" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="21" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="400" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="21" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; line-height: 22px; white-space: pre;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="290" y="320" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="24" target="25" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="470" y="435"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="27" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;так&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="26" vertex="1" connectable="0">
+                    <mxGeometry x="-0.15" relative="1" as="geometry">
+                        <mxPoint x="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="31" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="24" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="275" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="33" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ні&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="31" vertex="1" connectable="0">
+                    <mxGeometry x="-0.12" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="24" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;] &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min&lt;/span&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="275" y="400" width="150" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="113" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="25" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="275" y="485"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="25" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min_index&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;1&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="460" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="32" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="275" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="35" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;так&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="34" vertex="1" connectable="0">
+                    <mxGeometry x="-0.21" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="37" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="32" target="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="390" y="535"/>
+                            <mxPoint x="390" y="690"/>
+                            <mxPoint x="190" y="690"/>
+                            <mxPoint x="190" y="185"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="39" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ні&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="37" vertex="1" connectable="0">
+                    <mxGeometry x="-0.9631" y="2" relative="1" as="geometry">
+                        <mxPoint x="23" y="47" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="32" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;] &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;max&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="500" width="150" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="114" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="36" target="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="278" y="690"/>
+                            <mxPoint x="190" y="690"/>
+                            <mxPoint x="190" y="185"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="36" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;max&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;max_index&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;1&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="610" width="155" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="46" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="44" target="45" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="44" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Мінімальний елемент &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;масиву під порядковим &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;номером &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;min_num + 1 &lt;/span&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;min&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="708" y="1510" width="237" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="45" edge="1" target="48">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="832" y="1730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="45" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Максимальний елемент &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;масиву під порядковим &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;номером &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;max_num + 1 &lt;/span&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;max&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="710" y="1620" width="230" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="кінець" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="774" y="1730" width="105" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="865.5263157894738" y="100.00000000000011" as="targetPoint"/>
+                        <mxPoint x="865" y="80" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="54" value="" style="edgeStyle=none;html=1;" parent="1" source="52" target="53" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="52" value="&lt;div style=&quot;background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; line-height: 22px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;&lt;div style=&quot;color: light-dark(rgb(233, 225, 248), rgb(45, 38, 58));&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;min_num&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;0&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;&lt;font color=&quot;#e9e1f8&quot;&gt; &lt;/font&gt;&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;max_num&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;0 &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="805" y="100" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="53" target="55" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="53" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Введіть 10 &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;чисел в порядку &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;зростання:&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="790" y="180" width="155" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="55" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="867.7368421052633" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="60" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="55" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="860" y="390" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="990" y="285"/>
+                            <mxPoint x="990" y="370"/>
+                            <mxPoint x="860" y="370"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="55" value="&lt;div style=&quot;background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="762.5" y="270" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="59" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="58" target="55" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="340"/>
+                            <mxPoint x="740" y="285"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="58" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Введення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;]&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="811.25" y="320" width="112.5" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="63" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="61" target="62" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="61" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; line-height: 22px; white-space: pre;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;min&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; line-height: 22px; white-space: pre;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;max&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="815" y="390" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="65" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="62" target="64" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="62" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="860" y="800" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="990" y="475"/>
+                            <mxPoint x="990" y="780"/>
+                            <mxPoint x="860" y="780"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="62" value="&lt;div style=&quot;background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;&lt;span style=&quot;color: rgb(139, 92, 246);&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(139, 92, 246);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="460" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="67" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="64" target="62" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="740" y="545"/>
+                            <mxPoint x="740" y="475"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="68" value="ні" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="67" vertex="1" connectable="0">
+                    <mxGeometry x="-0.0566" y="2" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="69" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="64" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="865.1428571428573" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="70" value="так" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="69" vertex="1" connectable="0">
+                    <mxGeometry x="-0.2761" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="64" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;] &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;-&lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;]&lt;/span&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="752.5" y="510" width="225" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="72" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="71" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="865.1428571428573" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="71" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Ви ввели числа &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;не в порядку &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;зростання. &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(21, 21, 31); color: rgb(232, 219, 255); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;Спробуйте &lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(21, 21, 31); color: rgb(232, 219, 255); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;ще раз.&lt;/span&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="792.5" y="610" width="145" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="73" value="Кінець" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="740" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="78" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="77" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="865.217391304348" y="850" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="94" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="77" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="840" y="1160" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="1080" y="815"/>
+                            <mxPoint x="1080" y="1130"/>
+                            <mxPoint x="840" y="1130"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="77" value="&lt;div style=&quot;background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="800" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="80" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="84" target="85" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="990" y="885"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="81" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;так&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="80" vertex="1" connectable="0">
+                    <mxGeometry x="-0.15" relative="1" as="geometry">
+                        <mxPoint x="-15" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="82" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="84" target="89" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="795" y="930" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="83" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ні&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="82" vertex="1" connectable="0">
+                    <mxGeometry x="-0.12" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="84" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;] &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min&lt;/span&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="795" y="850" width="140" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="116" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="85" target="89" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="795" y="935"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="85" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;min&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;min_num&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="910" y="910" width="160" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="86" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="89" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="795" y="1060" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="87" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;так&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="86" vertex="1" connectable="0">
+                    <mxGeometry x="-0.21" y="1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="91" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="89" target="77" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="890" y="985"/>
+                            <mxPoint x="890" y="1120"/>
+                            <mxPoint x="700" y="1120"/>
+                            <mxPoint x="700" y="815"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="92" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ні&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="91" vertex="1" connectable="0">
+                    <mxGeometry x="-0.7982" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="89" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;] &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;max&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="950" width="150" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="115" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="90" target="77" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="798" y="1120"/>
+                            <mxPoint x="700" y="1120"/>
+                            <mxPoint x="700" y="815"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="90" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;max&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt;]&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;div style=&quot;color: rgb(233, 225, 248); line-height: 22px;&quot;&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;max_num&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248);&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: rgb(229, 167, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="1060" width="155" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="97" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="95" target="96" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="95" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Введені числа:&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="770" y="1280" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="98" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="96" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="840.0000000000002" y="1409.9999999999998" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="101" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="96" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="830.0000000000002" y="1509.9999999999998" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="970" y="1375"/>
+                            <mxPoint x="970" y="1480"/>
+                            <mxPoint x="830" y="1480"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="96" value="&lt;div style=&quot;background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;int&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #8b5cf6;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;10&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt;; &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(129, 140, 248);&quot;&gt;+&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252);&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="735" y="1360" width="210" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="100" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="99" target="96" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="720" y="1440"/>
+                            <mxPoint x="720" y="1375"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="99" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(192, 132, 252);&quot;&gt;arr&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(192, 132, 252);&quot;&gt;i&lt;/span&gt;&lt;span style=&quot;color: rgb(233, 225, 248); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;]&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="780" y="1410" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="102" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="103" target="105" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="103" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Мінімальний елемент &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;масиву під порядковим &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;номером &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;min_index &lt;/span&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;min&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="230" y="720" width="217" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="104" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="105" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="339" y="940" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="105" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Виведення:&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;Максимальний елемент &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;масиву під порядковим &lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;номером &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;max_index &lt;/span&gt;&lt;span style=&quot;color: rgb(232, 219, 255); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: rgb(192, 132, 252); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre;&quot;&gt;max&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+                    <mxGeometry x="230" y="830" width="217" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="106" value="кінець" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="285" y="940" width="105" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="108" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="107" target="7" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="107" value="&lt;span style=&quot;color: rgb(192, 192, 192); font-size: 14px;&quot;&gt;А (&lt;/span&gt;&lt;span style=&quot;font-size: 14px; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(129, 140, 248);&quot;&gt;FirstTask&lt;/span&gt;&lt;span style=&quot;font-size: 14px; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;()&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 192, 192); font-size: 14px; background-color: transparent;&quot;&gt;)&lt;/span&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="180" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="109" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;B&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font face=&quot;Consolas, Consolas, Courier New, monospace&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;(&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; white-space: pre; color: rgb(129, 140, 248);&quot;&gt;SecondTask&lt;/span&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;()&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; white-space: pre; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="340" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="111" value="&lt;span style=&quot;color: rgb(192, 192, 192); font-size: 14px;&quot;&gt;А (&lt;/span&gt;&lt;span style=&quot;font-size: 14px; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(129, 140, 248);&quot;&gt;FirstTask&lt;/span&gt;&lt;span style=&quot;font-size: 14px; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;()&lt;/span&gt;&lt;span style=&quot;color: rgb(192, 192, 192); font-size: 14px; background-color: transparent;&quot;&gt;)&lt;/span&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" parent="1" vertex="1">
+                    <mxGeometry x="285" y="30" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="112" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;B&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;font face=&quot;Consolas, Consolas, Courier New, monospace&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;(&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; white-space: pre; color: rgb(129, 140, 248);&quot;&gt;SecondTask&lt;/span&gt;&lt;span style=&quot;font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; white-space: pre; color: rgb(233, 225, 248);&quot;&gt;()&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; white-space: pre; font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" parent="1" vertex="1">
+                    <mxGeometry x="785" y="20" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="118" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="117" target="95">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="119" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;ні&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="118">
+                    <mxGeometry x="-0.2133" y="-2" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="121" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="117">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1000" y="1190.2" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="122" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;так&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="121">
+                    <mxGeometry x="-0.1306" y="-1" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="117" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min_num&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;==&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;0&lt;/span&gt;&lt;/div&gt;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="747.5" y="1160" width="185" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="124" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="123" target="95">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1060" y="1260"/>
+                            <mxPoint x="840" y="1260"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="123" value="&lt;div style=&quot;color: rgb(233, 225, 248); background-color: rgb(21, 21, 31); font-family: Consolas, Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 22px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #c084fc;&quot;&gt;min_num&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #818cf8;&quot;&gt;=&lt;/span&gt;&lt;span style=&quot;color: #e9e1f8;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;color: #e5a7fc;&quot;&gt;1&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="1000" y="1160" width="120" height="60" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

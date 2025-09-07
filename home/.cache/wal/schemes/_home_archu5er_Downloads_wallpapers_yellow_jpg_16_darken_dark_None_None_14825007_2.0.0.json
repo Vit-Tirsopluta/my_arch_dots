@@ -1,0 +1,28 @@
+{
+    "checksum": "fc3744f2456000befc1f87047c8d0110",
+    "wallpaper": "/home/archu5er/Downloads/wallpapers/yellow.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#120a07",
+        "foreground": "#c3c1c1",
+        "cursor": "#c3c1c1"
+    },
+    "colors": {
+        "color0": "#120a07",
+        "color1": "#a47238",
+        "color2": "#a8774d",
+        "color3": "#545065",
+        "color4": "#645c6d",
+        "color5": "#807277",
+        "color6": "#9f8170",
+        "color7": "#968e8c",
+        "color8": "#6a5c56",
+        "color9": "#DB984B",
+        "color10": "#E09F67",
+        "color11": "#716B87",
+        "color12": "#867B92",
+        "color13": "#AB999F",
+        "color14": "#D5AC96",
+        "color15": "#c3c1c1"
+    }
+}

@@ -1,0 +1,1493 @@
+📂 DIRNAME /tmp/.mount_upscayHpfwPx/resources/app.asar/export/electron
+🚃 App Path:  /tmp/.mount_upscayHpfwPx/resources/app.asar
+🚀 Checking for updates
+22:58:14.482 › 🆙 Upscayl version: 2.15.0 FOSS
+22:58:14.486 › 🚀 UPSCAYL EXEC PATH:  /tmp/.mount_upscayHpfwPx/resources/bin/upscayl-bin
+22:58:14.487 › 🚀 MODELS PATH:  /tmp/.mount_upscayHpfwPx/resources/models
+22:58:14.489 › 🚃 App Path:  /tmp/.mount_upscayHpfwPx/resources/app.asar
+[147161:0723/225816.033414:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 1 times!
+22:58:16.209 › 💻 System Info: {"platform":"linux","release":"6.15.6-arch1-1","arch":"x64","model":"12th Gen Intel(R) Core(TM) i5-12450H","cpuCount":12,"gpu":{"active":true,"cudaComputeCapabilityMajor":0,"deviceId":8093,"gpuPreference":0,"vendorId":4318}}
+Checking for update
+Update for version 2.15.0 is not available (latest version: 2.15.0, downgrade is disallowed).
+22:58:19.662 › 🔄 Resetting image paths
+22:58:23.898 › 🖼️ Updating Image Path:  /home/archu5er/Downloads/blue_wallpaper.jpg
+22:58:23.899 › 📄 Selected File Path:  /home/archu5er/Downloads/blue_wallpaper.jpg
+22:58:23.902 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Downloads/blue_wallpaper.jpg
+22:58:23.910 › 🖼 Selected Image Path:  /home/archu5er/Downloads/blue_wallpaper.jpg
+22:58:23.912 › 📁 Selected Image Directory:  /home/archu5er/Downloads
+22:58:23.913 › 🖼 imagePath:  /home/archu5er/Downloads/blue_wallpaper.jpg
+22:58:23.914 › 🔤 Extension:  jpg
+22:58:23.915 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Downloads/blue_wallpaper.jpg
+[147161:0723/225823.935960:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 2 times!
+[147161:0723/225828.766964:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 3 times!
+22:58:37.952 › 📁 Updating Folder Path:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr
+22:58:37.953 › 📁 Selected Folder Path:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr
+22:58:37.966 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr
+22:58:37.968 › 🗂 Setting Output Path:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr
+22:58:37.979 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr
+22:58:38.804 › 🔄 Resetting Upscaled Image Path
+22:58:38.807 › ✅ Upscayl Variables:  {"model":"digital-art-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Downloads","fileNameWithExt":"blue_wallpaper.jpg","outputDir":"/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr","outFile":"/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png","fileName":"blue_wallpaper","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+22:58:38.809 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Downloads/blue_wallpaper.jpg',
+  '-o',
+  '/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png',
+  '-m',
+  '/tmp/.mount_upscayHpfwPx/resources/models',
+  '-n',
+  'digital-art-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+22:58:38.840 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscayHpfwPx/resources/bin/upscayl-bin","args":["/tmp/.mount_upscayHpfwPx/resources/bin/upscayl-bin","-i","/home/archu5er/Downloads/blue_wallpaper.jpg","-o","/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png","-m","/tmp/.mount_upscayHpfwPx/resources/models","-n","digital-art-4x","-f","png","-c","0"]}
+22:58:38.842 › 🛑 Updating Stopped:  false
+22:58:38.845 › 🏁 UPSCAYL
+22:58:38.846 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"digital-art-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Downloads","fileNameWithExt":"blue_wallpaper.jpg","outputDir":"/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr","outFile":"/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png","fileName":"blue_wallpaper","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+22:58:38.852 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Downloads/blue_wallpaper.jpg,-o,/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png,-m,/tmp/.mount_upscayHpfwPx/resources/models,-n,digital-art-4x,-f,png,-c,0
+22:58:38.854 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscayHpfwPx/resources/bin/upscayl-bin","args":["/tmp/.mount_upscayHpfwPx/resources/bin/upscayl-bin","-i","/home/archu5er/Downloads/blue_wallpaper.jpg","-o","/home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png","-m","/tmp/.mount_upscayHpfwPx/resources/models","-n","digital-art-4x","-f","png","-c","0"]}
+22:58:38.855 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+22:58:38.916 › 🚀 Starting Upscayl - Copyright © 2024
+
+22:58:38.921 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+
+22:58:38.922 › ✨ Detected scale x4
+✨ Using the default scale x4
+
+22:58:38.924 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+22:58:38.927 › 🎒 BACKEND REPORTED:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+22:58:38.928 › 🚧 UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+22:58:39.052 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+22:58:39.056 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+22:58:39.062 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+22:58:42.431 › 0.00%
+
+22:58:42.434 › 🎒 BACKEND REPORTED:  0.00%
+
+22:58:42.441 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+22:58:42.639 › 4.17%
+
+22:58:42.641 › 🎒 BACKEND REPORTED:  4.17%
+
+22:58:42.645 › 🚧 UPSCAYL_PROGRESS:  4.17%
+
+22:58:42.846 › 8.33%
+
+22:58:42.849 › 🎒 BACKEND REPORTED:  8.33%
+
+22:58:42.856 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+22:58:43.053 › 12.50%
+
+22:58:43.057 › 🎒 BACKEND REPORTED:  12.50%
+
+22:58:43.064 › 🚧 UPSCAYL_PROGRESS:  12.50%
+
+22:58:43.264 › 16.67%
+
+22:58:43.267 › 🎒 BACKEND REPORTED:  16.67%
+
+22:58:43.271 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+22:58:43.474 › 20.83%
+
+22:58:43.477 › 🎒 BACKEND REPORTED:  20.83%
+
+22:58:43.481 › 🚧 UPSCAYL_PROGRESS:  20.83%
+
+22:58:43.700 › 25.00%
+
+22:58:43.705 › 🎒 BACKEND REPORTED:  25.00%
+
+22:58:43.712 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+22:58:43.916 › 29.17%
+
+22:58:43.920 › 🎒 BACKEND REPORTED:  29.17%
+
+22:58:43.924 › 🚧 UPSCAYL_PROGRESS:  29.17%
+
+22:58:44.119 › 33.33%
+
+22:58:44.123 › 🎒 BACKEND REPORTED:  33.33%
+
+22:58:44.129 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+22:58:44.329 › 37.50%
+
+22:58:44.332 › 🎒 BACKEND REPORTED:  37.50%
+
+22:58:44.337 › 🚧 UPSCAYL_PROGRESS:  37.50%
+
+22:58:44.539 › 41.67%
+
+22:58:44.543 › 🎒 BACKEND REPORTED:  41.67%
+
+22:58:44.549 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+22:58:44.750 › 45.83%
+
+22:58:44.753 › 🎒 BACKEND REPORTED:  45.83%
+
+22:58:44.757 › 🚧 UPSCAYL_PROGRESS:  45.83%
+
+22:58:44.966 › 50.00%
+
+22:58:44.970 › 🎒 BACKEND REPORTED:  50.00%
+
+22:58:44.974 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+22:58:45.176 › 54.17%
+
+22:58:45.184 › 🎒 BACKEND REPORTED:  54.17%
+
+22:58:45.189 › 🚧 UPSCAYL_PROGRESS:  54.17%
+
+22:58:45.385 › 58.33%
+
+22:58:45.388 › 🎒 BACKEND REPORTED:  58.33%
+
+22:58:45.394 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+22:58:45.594 › 62.50%
+
+22:58:45.598 › 🎒 BACKEND REPORTED:  62.50%
+
+22:58:45.602 › 🚧 UPSCAYL_PROGRESS:  62.50%
+
+22:58:45.804 › 66.67%
+
+22:58:45.807 › 🎒 BACKEND REPORTED:  66.67%
+
+22:58:45.811 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+22:58:46.015 › 70.83%
+
+22:58:46.019 › 🎒 BACKEND REPORTED:  70.83%
+
+22:58:46.028 › 🚧 UPSCAYL_PROGRESS:  70.83%
+
+22:58:46.118 › 75.00%
+
+22:58:46.120 › 🎒 BACKEND REPORTED:  75.00%
+
+22:58:46.124 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+22:58:46.211 › 79.17%
+
+22:58:46.215 › 🎒 BACKEND REPORTED:  79.17%
+
+22:58:46.218 › 🚧 UPSCAYL_PROGRESS:  79.17%
+
+22:58:46.303 › 83.33%
+
+22:58:46.306 › 🎒 BACKEND REPORTED:  83.33%
+
+22:58:46.313 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+22:58:46.396 › 87.50%
+
+22:58:46.399 › 🎒 BACKEND REPORTED:  87.50%
+
+22:58:46.403 › 🚧 UPSCAYL_PROGRESS:  87.50%
+
+22:58:46.489 › 91.67%
+
+22:58:46.492 › 🎒 BACKEND REPORTED:  91.67%
+
+22:58:46.496 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+22:58:46.582 › 95.83%
+
+22:58:46.585 › 🎒 BACKEND REPORTED:  95.83%
+
+22:58:46.590 › 🚧 UPSCAYL_PROGRESS:  95.83%
+
+22:58:56.387 › 100.00%
+
+🙌 Upscayled Successfully!
+
+22:58:56.391 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+22:58:56.395 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+22:58:57.123 › 💯 Done upscaling
+
+(upscayl:147113): libnotify-WARNING **: 22:58:57.135: Failed to connect to proxy
+
+(upscayl:147113): libnotify-WARNING **: 22:58:57.137: Failed to connect to proxy
+
+(upscayl:147113): libnotify-WARNING **: 22:58:57.139: Failed to connect to proxy
+[147113:0723/225857.141090:ERROR:libnotify_notification.cc(49)] notify_notification_show: domain=685 code=2 message="GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable"
+22:58:57.143 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+22:58:57.144 › upscaledImagePath:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png
+22:58:57.145 › 💯 UPSCAYL_DONE:  /home/archu5er/Documents/themes/themes/catppuccin/sapphire/hypr/blue_wallpaper_upscayl_4x_digital-art-4x.png
+📂 DIRNAME /tmp/.mount_upscayf7Nprc/resources/app.asar/export/electron
+🚃 App Path:  /tmp/.mount_upscayf7Nprc/resources/app.asar
+🚀 Checking for updates
+19:52:53.889 › 🆙 Upscayl version: 2.15.0 FOSS
+19:52:53.891 › 🚀 UPSCAYL EXEC PATH:  /tmp/.mount_upscayf7Nprc/resources/bin/upscayl-bin
+19:52:53.892 › 🚀 MODELS PATH:  /tmp/.mount_upscayf7Nprc/resources/models
+19:52:53.892 › 🚃 App Path:  /tmp/.mount_upscayf7Nprc/resources/app.asar
+19:52:54.845 › 💻 System Info: {"platform":"linux","release":"6.16.4-arch1-1","arch":"x64","model":"12th Gen Intel(R) Core(TM) i5-12450H","cpuCount":12,"gpu":{"active":true,"cudaComputeCapabilityMajor":0,"deviceId":8093,"gpuPreference":0,"vendorId":4318}}
+Checking for update
+Generated new staging user ID: 5486411e-acfa-5d40-8543-4eed9edf8c64
+📂 DIRNAME /tmp/.mount_upscaywdY8Ew/resources/app.asar/export/electron
+🚃 App Path:  /tmp/.mount_upscaywdY8Ew/resources/app.asar
+🚀 Checking for updates
+19:53:00.615 › 🆙 Upscayl version: 2.15.0 FOSS
+19:53:00.617 › 🚀 UPSCAYL EXEC PATH:  /tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin
+19:53:00.617 › 🚀 MODELS PATH:  /tmp/.mount_upscaywdY8Ew/resources/models
+19:53:00.618 › 🚃 App Path:  /tmp/.mount_upscaywdY8Ew/resources/app.asar
+19:53:01.567 › 💻 System Info: {"platform":"linux","release":"6.16.4-arch1-1","arch":"x64","model":"12th Gen Intel(R) Core(TM) i5-12450H","cpuCount":12,"gpu":{"active":true,"cudaComputeCapabilityMajor":0,"deviceId":8093,"gpuPreference":0,"vendorId":4318}}
+Checking for update
+Update for version 2.15.0 is not available (latest version: 2.15.0, downgrade is disallowed).
+19:54:14.160 › 🔄 Resetting image paths
+19:54:23.248 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/blue.jpg
+19:54:23.248 › 📄 Selected File Path:  /home/archu5er/Pictures/blue.jpg
+19:54:23.250 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/blue.jpg
+19:54:23.253 › 🖼 Selected Image Path:  /home/archu5er/Pictures/blue.jpg
+19:54:23.253 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+19:54:23.255 › 🖼 imagePath:  /home/archu5er/Pictures/blue.jpg
+19:54:23.255 › 🔤 Extension:  jpg
+19:54:23.257 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/blue.jpg
+19:54:55.200 › 📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:54:55.201 › 📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:54:55.204 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:54:55.205 › 🗂 Setting Output Path:  /home/archu5er/wallpapers
+19:54:55.209 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:54:58.300 › 🔄 Resetting Upscaled Image Path
+19:54:58.301 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"blue.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","fileName":"blue","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:54:58.301 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/blue.jpg',
+  '-o',
+  '/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+19:54:58.316 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:54:58.317 › 🛑 Updating Stopped:  false
+19:54:58.317 › 🏁 UPSCAYL
+19:54:58.318 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"blue.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","fileName":"blue","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:54:58.318 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/blue.jpg,-o,/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+19:54:58.318 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:54:58.319 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+19:54:58.333 › 🚀 Starting Upscayl - Copyright © 2024
+
+19:54:58.334 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+
+19:54:58.335 › ✨ Detected scale x4
+✨ Using the default scale x4
+
+19:54:58.336 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+
+19:54:58.337 › 🎒 BACKEND REPORTED:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+19:54:58.337 › 🚧 UPSCAYL_PROGRESS:  ✨ Detected scale x4
+✨ Using the default scale x4
+
+19:54:58.402 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:54:58.403 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:54:58.404 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:55:02.203 › 0.00%
+
+19:55:02.204 › 🎒 BACKEND REPORTED:  0.00%
+
+19:55:02.206 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+19:55:02.890 › 4.17%
+
+19:55:02.891 › 🎒 BACKEND REPORTED:  4.17%
+
+19:55:02.892 › 🚧 UPSCAYL_PROGRESS:  4.17%
+
+19:55:03.578 › 8.33%
+
+19:55:03.579 › 🎒 BACKEND REPORTED:  8.33%
+
+19:55:03.581 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+19:55:04.266 › 12.50%
+
+19:55:04.267 › 🎒 BACKEND REPORTED:  12.50%
+
+19:55:04.269 › 🚧 UPSCAYL_PROGRESS:  12.50%
+
+19:55:04.954 › 16.67%
+
+19:55:04.955 › 🎒 BACKEND REPORTED:  16.67%
+
+19:55:04.957 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+19:55:05.649 › 20.83%
+
+19:55:05.656 › 🎒 BACKEND REPORTED:  20.83%
+
+19:55:05.657 › 🚧 UPSCAYL_PROGRESS:  20.83%
+
+19:55:06.348 › 25.00%
+
+19:55:06.349 › 🎒 BACKEND REPORTED:  25.00%
+
+19:55:06.350 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+19:55:07.040 › 29.17%
+
+19:55:07.041 › 🎒 BACKEND REPORTED:  29.17%
+
+19:55:07.042 › 🚧 UPSCAYL_PROGRESS:  29.17%
+
+19:55:07.734 › 33.33%
+
+19:55:07.735 › 🎒 BACKEND REPORTED:  33.33%
+
+19:55:07.737 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+19:55:08.428 › 37.50%
+
+19:55:08.429 › 🎒 BACKEND REPORTED:  37.50%
+
+19:55:08.430 › 🚧 UPSCAYL_PROGRESS:  37.50%
+
+19:55:09.122 › 41.67%
+
+19:55:09.123 › 🎒 BACKEND REPORTED:  41.67%
+
+19:55:09.125 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+19:55:09.823 › 45.83%
+
+19:55:09.824 › 🎒 BACKEND REPORTED:  45.83%
+
+19:55:09.825 › 🚧 UPSCAYL_PROGRESS:  45.83%
+
+19:55:10.522 › 50.00%
+
+19:55:10.523 › 🎒 BACKEND REPORTED:  50.00%
+
+19:55:10.525 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+19:55:11.218 › 54.17%
+
+19:55:11.220 › 🎒 BACKEND REPORTED:  54.17%
+
+19:55:11.221 › 🚧 UPSCAYL_PROGRESS:  54.17%
+
+19:55:11.917 › 58.33%
+
+19:55:11.918 › 🎒 BACKEND REPORTED:  58.33%
+
+19:55:11.919 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+19:55:12.615 › 62.50%
+
+19:55:12.616 › 🎒 BACKEND REPORTED:  62.50%
+
+19:55:12.617 › 🚧 UPSCAYL_PROGRESS:  62.50%
+
+19:55:13.313 › 66.67%
+
+19:55:13.314 › 🎒 BACKEND REPORTED:  66.67%
+
+19:55:13.315 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+19:55:14.019 › 70.83%
+
+19:55:14.020 › 🎒 BACKEND REPORTED:  70.83%
+
+19:55:14.022 › 🚧 UPSCAYL_PROGRESS:  70.83%
+
+19:55:14.722 › 75.00%
+
+19:55:14.723 › 🎒 BACKEND REPORTED:  75.00%
+
+19:55:14.724 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+19:55:15.417 › 79.17%
+
+19:55:15.424 › 🎒 BACKEND REPORTED:  79.17%
+
+19:55:15.425 › 🚧 UPSCAYL_PROGRESS:  79.17%
+
+19:55:16.115 › 83.33%
+
+19:55:16.116 › 🎒 BACKEND REPORTED:  83.33%
+
+19:55:16.117 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+19:55:16.810 › 87.50%
+
+19:55:16.811 › 🎒 BACKEND REPORTED:  87.50%
+
+19:55:16.813 › 🚧 UPSCAYL_PROGRESS:  87.50%
+
+19:55:17.510 › 91.67%
+
+19:55:17.512 › 🎒 BACKEND REPORTED:  91.67%
+
+19:55:17.513 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+19:55:18.215 › 95.83%
+
+19:55:18.216 › 🎒 BACKEND REPORTED:  95.83%
+
+19:55:18.217 › 🚧 UPSCAYL_PROGRESS:  95.83%
+
+19:55:20.321 › 100.00%
+
+🙌 Upscayled Successfully!
+
+19:55:20.323 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:55:20.324 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:55:20.780 › 💯 Done upscaling
+19:55:20.839 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+19:55:20.839 › upscaledImagePath:  /home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png
+19:55:20.839 › 💯 UPSCAYL_DONE:  /home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png
+19:55:35.545 › 🔄 Resetting image paths
+[145575:0905/195535.571075:ERROR:browser_main_loop.cc(275)] Gtk: gtk_file_chooser_widget_set_current_name: assertion 'priv->action == GTK_FILE_CHOOSER_ACTION_SAVE || priv->action == GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER' failed
+19:55:41.407 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/dark.jpg
+19:55:41.408 › 📄 Selected File Path:  /home/archu5er/Pictures/dark.jpg
+19:55:41.409 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/dark.jpg
+19:55:41.410 › 🖼 Selected Image Path:  /home/archu5er/Pictures/dark.jpg
+19:55:41.411 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+19:55:41.411 › 🖼 imagePath:  /home/archu5er/Pictures/dark.jpg
+19:55:41.411 › 🔤 Extension:  jpg
+19:55:41.412 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/dark.jpg
+19:55:44.735 › 🔄 Resetting Upscaled Image Path
+19:55:44.735 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"dark.jpg","outputDir":"/home/archu5er/Pictures","outFile":"/home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png","fileName":"dark","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:55:44.735 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/dark.jpg',
+  '-o',
+  '/home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+19:55:44.742 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:55:44.742 › 🛑 Updating Stopped:  false
+19:55:44.743 › 🏁 UPSCAYL
+19:55:44.743 › 🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:55:44.743 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"dark.jpg","outputDir":"/home/archu5er/Pictures","outFile":"/home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png","fileName":"dark","scale":"4","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:55:44.743 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/dark.jpg,-o,/home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+19:55:44.744 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:55:44.744 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+19:55:44.745 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:55:44.746 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:55:44.823 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:55:44.824 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:55:44.826 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:55:47.872 › 0.00%
+
+19:55:47.873 › 🎒 BACKEND REPORTED:  0.00%
+
+19:55:47.875 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+19:55:48.579 › 4.17%
+
+19:55:48.580 › 🎒 BACKEND REPORTED:  4.17%
+
+19:55:48.582 › 🚧 UPSCAYL_PROGRESS:  4.17%
+
+19:55:49.290 › 8.33%
+
+19:55:49.291 › 🎒 BACKEND REPORTED:  8.33%
+
+19:55:49.292 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+19:55:50.002 › 12.50%
+
+19:55:50.003 › 🎒 BACKEND REPORTED:  12.50%
+
+19:55:50.005 › 🚧 UPSCAYL_PROGRESS:  12.50%
+
+19:55:50.716 › 16.67%
+
+19:55:50.718 › 🎒 BACKEND REPORTED:  16.67%
+
+19:55:50.720 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+19:55:51.439 › 20.83%
+
+19:55:51.440 › 🎒 BACKEND REPORTED:  20.83%
+
+19:55:51.442 › 🚧 UPSCAYL_PROGRESS:  20.83%
+
+19:55:52.162 › 25.00%
+
+19:55:52.163 › 🎒 BACKEND REPORTED:  25.00%
+
+19:55:52.164 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+19:55:52.875 › 29.17%
+
+19:55:52.876 › 🎒 BACKEND REPORTED:  29.17%
+
+19:55:52.878 › 🚧 UPSCAYL_PROGRESS:  29.17%
+
+19:55:53.590 › 33.33%
+
+19:55:53.591 › 🎒 BACKEND REPORTED:  33.33%
+
+19:55:53.593 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+19:55:54.305 › 37.50%
+
+19:55:54.306 › 🎒 BACKEND REPORTED:  37.50%
+
+19:55:54.307 › 🚧 UPSCAYL_PROGRESS:  37.50%
+
+19:55:55.023 › 41.67%
+
+19:55:55.024 › 🎒 BACKEND REPORTED:  41.67%
+
+19:55:55.025 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+19:55:55.754 › 45.83%
+
+19:55:55.754 › 🎒 BACKEND REPORTED:  45.83%
+
+19:55:55.756 › 🚧 UPSCAYL_PROGRESS:  45.83%
+
+19:55:56.570 › 50.00%
+
+19:55:56.571 › 🎒 BACKEND REPORTED:  50.00%
+
+19:55:56.573 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+19:55:57.370 › 54.17%
+
+19:55:57.372 › 🎒 BACKEND REPORTED:  54.17%
+
+19:55:57.373 › 🚧 UPSCAYL_PROGRESS:  54.17%
+
+19:55:58.152 › 58.33%
+
+19:55:58.153 › 🎒 BACKEND REPORTED:  58.33%
+
+19:55:58.155 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+19:55:58.950 › 62.50%
+
+19:55:58.956 › 🎒 BACKEND REPORTED:  62.50%
+
+19:55:58.958 › 🚧 UPSCAYL_PROGRESS:  62.50%
+
+19:55:59.757 › 66.67%
+
+19:55:59.758 › 🎒 BACKEND REPORTED:  66.67%
+
+19:55:59.760 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+19:56:00.559 › 70.83%
+
+19:56:00.560 › 🎒 BACKEND REPORTED:  70.83%
+
+19:56:00.561 › 🚧 UPSCAYL_PROGRESS:  70.83%
+
+19:56:00.925 › 75.00%
+
+19:56:00.926 › 🎒 BACKEND REPORTED:  75.00%
+
+19:56:00.927 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+19:56:01.283 › 79.17%
+
+19:56:01.284 › 🎒 BACKEND REPORTED:  79.17%
+
+19:56:01.285 › 🚧 UPSCAYL_PROGRESS:  79.17%
+
+19:56:01.638 › 83.33%
+
+19:56:01.639 › 🎒 BACKEND REPORTED:  83.33%
+
+19:56:01.640 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+19:56:02.000 › 87.50%
+
+19:56:02.001 › 🎒 BACKEND REPORTED:  87.50%
+
+19:56:02.002 › 🚧 UPSCAYL_PROGRESS:  87.50%
+
+19:56:02.353 › 91.67%
+
+19:56:02.354 › 🎒 BACKEND REPORTED:  91.67%
+
+19:56:02.356 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+19:56:02.715 › 95.83%
+
+19:56:02.716 › 🎒 BACKEND REPORTED:  95.83%
+
+19:56:02.718 › 🚧 UPSCAYL_PROGRESS:  95.83%
+
+19:56:03.765 › 100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:03.767 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:03.768 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:04.074 › 💯 Done upscaling
+19:56:04.078 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+19:56:04.078 › upscaledImagePath:  /home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png
+19:56:04.078 › 💯 UPSCAYL_DONE:  /home/archu5er/Pictures/dark_upscayl_4x_upscayl-standard-4x.png
+19:56:16.355 › 🔄 Resetting image paths
+[145575:0905/195616.377726:ERROR:browser_main_loop.cc(275)] Gtk: gtk_file_chooser_widget_set_current_name: assertion 'priv->action == GTK_FILE_CHOOSER_ACTION_SAVE || priv->action == GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER' failed
+19:56:25.337 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/green1.jpg
+19:56:25.337 › 📄 Selected File Path:  /home/archu5er/Pictures/green1.jpg
+19:56:25.339 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/green1.jpg
+19:56:25.339 › 🖼 Selected Image Path:  /home/archu5er/Pictures/green1.jpg
+19:56:25.339 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+19:56:25.339 › 🖼 imagePath:  /home/archu5er/Pictures/green1.jpg
+19:56:25.339 › 🔤 Extension:  jpg
+19:56:25.344 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/green1.jpg
+19:56:32.107 › 📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:56:32.107 › 📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:56:32.111 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:56:32.111 › 🗂 Setting Output Path:  /home/archu5er/wallpapers
+19:56:32.115 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:56:33.937 › 🔄 Resetting Upscaled Image Path
+19:56:33.937 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"green1.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png","fileName":"green1","scale":"6","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:56:33.938 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/green1.jpg',
+  '-o',
+  '/home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png',
+  '-s',
+  '6',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+19:56:33.946 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:56:33.946 › 🛑 Updating Stopped:  false
+19:56:33.947 › 🏁 UPSCAYL
+19:56:33.947 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"green1.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png","fileName":"green1","scale":"6","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:56:33.947 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/green1.jpg,-o,/home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png,-s,6,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+19:56:33.947 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:56:33.948 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+19:56:33.949 › 🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:33.950 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:33.952 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:34.025 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:34.027 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:34.027 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:36.882 › 0.00%
+
+19:56:36.884 › 🎒 BACKEND REPORTED:  0.00%
+
+19:56:36.885 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+19:56:37.599 › 16.67%
+
+19:56:37.601 › 🎒 BACKEND REPORTED:  16.67%
+
+19:56:37.602 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+19:56:38.201 › 33.33%
+
+19:56:38.202 › 🎒 BACKEND REPORTED:  33.33%
+
+19:56:38.203 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+19:56:38.668 › 50.00%
+
+19:56:38.669 › 🎒 BACKEND REPORTED:  50.00%
+
+19:56:38.670 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+19:56:39.134 › 66.67%
+
+19:56:39.135 › 🎒 BACKEND REPORTED:  66.67%
+
+19:56:39.136 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+19:56:39.517 › 83.33%
+
+19:56:39.518 › 🎒 BACKEND REPORTED:  83.33%
+
+19:56:39.519 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+19:56:39.520 › 🏞️ Resizing image according to output scale
+
+19:56:39.520 › 🎒 BACKEND REPORTED:  🏞️ Resizing image according to output scale
+
+19:56:39.521 › 🚧 UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+19:56:39.548 › 🏞️ Scaled image from 564x317 to 3384x1902
+
+19:56:39.549 › 🎒 BACKEND REPORTED:  🏞️ Scaled image from 564x317 to 3384x1902
+
+19:56:39.550 › 🚧 UPSCAYL_PROGRESS:  🏞️ Scaled image from 564x317 to 3384x1902
+
+19:56:40.581 › 100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:40.582 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:40.583 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:56:40.857 › 💯 Done upscaling
+19:56:40.863 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+19:56:40.864 › upscaledImagePath:  /home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png
+19:56:40.864 › 💯 UPSCAYL_DONE:  /home/archu5er/wallpapers/green1_upscayl_6x_upscayl-standard-4x.png
+19:56:47.760 › 🔄 Resetting image paths
+[145575:0905/195647.776623:ERROR:browser_main_loop.cc(275)] Gtk: gtk_file_chooser_widget_set_current_name: assertion 'priv->action == GTK_FILE_CHOOSER_ACTION_SAVE || priv->action == GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER' failed
+19:56:51.538 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/green2.jpg
+19:56:51.538 › 📄 Selected File Path:  /home/archu5er/Pictures/green2.jpg
+19:56:51.540 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/green2.jpg
+19:56:51.540 › 🖼 Selected Image Path:  /home/archu5er/Pictures/green2.jpg
+19:56:51.541 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+19:56:51.541 › 🖼 imagePath:  /home/archu5er/Pictures/green2.jpg
+19:56:51.541 › 🔤 Extension:  jpg
+19:56:51.541 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/green2.jpg
+19:56:53.743 › 📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:56:53.743 › 📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:56:53.746 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:56:53.747 › 🗂 Setting Output Path:  /home/archu5er/wallpapers
+19:56:53.749 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:56:55.043 › 🔄 Resetting Upscaled Image Path
+19:56:55.043 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"green2.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png","fileName":"green2","scale":"6","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:56:55.043 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/green2.jpg',
+  '-o',
+  '/home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png',
+  '-s',
+  '6',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+19:56:55.050 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:56:55.050 › 🛑 Updating Stopped:  false
+19:56:55.051 › 🏁 UPSCAYL
+19:56:55.051 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"green2.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png","fileName":"green2","scale":"6","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:56:55.051 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/green2.jpg,-o,/home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png,-s,6,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+19:56:55.051 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:56:55.051 › 🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:55.052 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+19:56:55.054 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:55.054 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:56:55.135 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:55.137 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:55.137 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:56:57.857 › 0.00%
+
+19:56:57.858 › 🎒 BACKEND REPORTED:  0.00%
+
+19:56:57.860 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+19:56:58.577 › 4.17%
+
+19:56:58.578 › 🎒 BACKEND REPORTED:  4.17%
+
+19:56:58.580 › 🚧 UPSCAYL_PROGRESS:  4.17%
+
+19:56:59.300 › 8.33%
+
+19:56:59.307 › 🎒 BACKEND REPORTED:  8.33%
+
+19:56:59.307 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+19:57:00.024 › 12.50%
+
+19:57:00.026 › 🎒 BACKEND REPORTED:  12.50%
+
+19:57:00.027 › 🚧 UPSCAYL_PROGRESS:  12.50%
+
+19:57:00.750 › 16.67%
+
+19:57:00.751 › 🎒 BACKEND REPORTED:  16.67%
+
+19:57:00.753 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+19:57:01.091 › 20.83%
+
+19:57:01.092 › 🎒 BACKEND REPORTED:  20.83%
+
+19:57:01.094 › 🚧 UPSCAYL_PROGRESS:  20.83%
+
+19:57:01.823 › 25.00%
+
+19:57:01.825 › 🎒 BACKEND REPORTED:  25.00%
+
+19:57:01.827 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+19:57:02.549 › 29.17%
+
+19:57:02.550 › 🎒 BACKEND REPORTED:  29.17%
+
+19:57:02.553 › 🚧 UPSCAYL_PROGRESS:  29.17%
+
+19:57:03.278 › 33.33%
+
+19:57:03.279 › 🎒 BACKEND REPORTED:  33.33%
+
+19:57:03.280 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+19:57:04.006 › 37.50%
+
+19:57:04.007 › 🎒 BACKEND REPORTED:  37.50%
+
+19:57:04.008 › 🚧 UPSCAYL_PROGRESS:  37.50%
+
+19:57:04.734 › 41.67%
+
+19:57:04.735 › 🎒 BACKEND REPORTED:  41.67%
+
+19:57:04.737 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+19:57:05.075 › 45.83%
+
+19:57:05.076 › 🎒 BACKEND REPORTED:  45.83%
+
+19:57:05.078 › 🚧 UPSCAYL_PROGRESS:  45.83%
+
+19:57:05.812 › 50.00%
+
+19:57:05.813 › 🎒 BACKEND REPORTED:  50.00%
+
+19:57:05.814 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+19:57:06.543 › 54.17%
+
+19:57:06.544 › 🎒 BACKEND REPORTED:  54.17%
+
+19:57:06.545 › 🚧 UPSCAYL_PROGRESS:  54.17%
+
+19:57:07.274 › 58.33%
+
+19:57:07.275 › 🎒 BACKEND REPORTED:  58.33%
+
+19:57:07.276 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+19:57:08.004 › 62.50%
+
+19:57:08.006 › 🎒 BACKEND REPORTED:  62.50%
+
+19:57:08.007 › 🚧 UPSCAYL_PROGRESS:  62.50%
+
+19:57:08.733 › 66.67%
+
+19:57:08.734 › 🎒 BACKEND REPORTED:  66.67%
+
+19:57:08.735 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+19:57:09.076 › 70.83%
+
+19:57:09.077 › 🎒 BACKEND REPORTED:  70.83%
+
+19:57:09.078 › 🚧 UPSCAYL_PROGRESS:  70.83%
+
+19:57:09.193 › 75.00%
+
+19:57:09.194 › 🎒 BACKEND REPORTED:  75.00%
+
+19:57:09.196 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+19:57:09.301 › 79.17%
+
+19:57:09.303 › 🎒 BACKEND REPORTED:  79.17%
+
+19:57:09.304 › 🚧 UPSCAYL_PROGRESS:  79.17%
+
+19:57:09.411 › 83.33%
+
+19:57:09.412 › 🎒 BACKEND REPORTED:  83.33%
+
+19:57:09.413 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+19:57:09.519 › 87.50%
+
+19:57:09.520 › 🎒 BACKEND REPORTED:  87.50%
+
+19:57:09.522 › 🚧 UPSCAYL_PROGRESS:  87.50%
+
+19:57:09.628 › 91.67%
+
+19:57:09.630 › 🎒 BACKEND REPORTED:  91.67%
+
+19:57:09.631 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+19:57:09.686 › 95.83%
+
+19:57:09.687 › 🎒 BACKEND REPORTED:  95.83%
+
+19:57:09.687 › 🏞️ Resizing image according to output scale
+
+19:57:09.688 › 🚧 UPSCAYL_PROGRESS:  95.83%
+
+19:57:09.689 › 🎒 BACKEND REPORTED:  🏞️ Resizing image according to output scale
+
+19:57:09.689 › 🚧 UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+19:57:09.788 › 🏞️ Scaled image from 1080x608 to 6480x3648
+
+19:57:09.789 › 🎒 BACKEND REPORTED:  🏞️ Scaled image from 1080x608 to 6480x3648
+
+19:57:09.790 › 🚧 UPSCAYL_PROGRESS:  🏞️ Scaled image from 1080x608 to 6480x3648
+
+19:57:13.575 › 100.00%
+
+🙌 Upscayled Successfully!
+
+19:57:13.576 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:57:13.578 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:57:14.072 › 💯 Done upscaling
+19:57:14.078 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+19:57:14.078 › upscaledImagePath:  /home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png
+19:57:14.078 › 💯 UPSCAYL_DONE:  /home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png
+19:59:23.458 › 🔄 Resetting image paths
+[145575:0905/195923.475798:ERROR:browser_main_loop.cc(275)] Gtk: gtk_file_chooser_widget_set_current_name: assertion 'priv->action == GTK_FILE_CHOOSER_ACTION_SAVE || priv->action == GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER' failed
+19:59:27.272 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/purple.jpg
+19:59:27.273 › 📄 Selected File Path:  /home/archu5er/Pictures/purple.jpg
+19:59:27.275 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/purple.jpg
+19:59:27.277 › 🖼 Selected Image Path:  /home/archu5er/Pictures/purple.jpg
+19:59:27.278 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+19:59:27.278 › 🖼 imagePath:  /home/archu5er/Pictures/purple.jpg
+19:59:27.279 › 🔤 Extension:  jpg
+19:59:27.279 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/purple.jpg
+19:59:32.599 › 📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:59:32.599 › 📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:59:32.603 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/wallpapers
+19:59:32.603 › 🗂 Setting Output Path:  /home/archu5er/wallpapers
+19:59:32.606 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/wallpapers
+19:59:36.939 › 🔄 Resetting Upscaled Image Path
+19:59:36.939 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"purple.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png","fileName":"purple","scale":"3","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:59:36.940 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/purple.jpg',
+  '-o',
+  '/home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png',
+  '-s',
+  '3',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+19:59:36.946 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:59:36.946 › 🛑 Updating Stopped:  false
+19:59:36.946 › 🏁 UPSCAYL
+19:59:36.947 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"purple.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png","fileName":"purple","scale":"3","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+19:59:36.948 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/purple.jpg,-o,/home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png,-s,3,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+19:59:36.948 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+19:59:36.948 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+19:59:36.952 › 🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:59:36.953 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:59:36.954 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+19:59:37.028 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:59:37.029 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:59:37.030 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+19:59:39.719 › 0.00%
+
+19:59:39.720 › 🎒 BACKEND REPORTED:  0.00%
+
+19:59:39.722 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+19:59:40.428 › 4.17%
+
+19:59:40.429 › 🎒 BACKEND REPORTED:  4.17%
+
+19:59:40.430 › 🚧 UPSCAYL_PROGRESS:  4.17%
+
+19:59:41.138 › 8.33%
+
+19:59:41.140 › 🎒 BACKEND REPORTED:  8.33%
+
+19:59:41.142 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+19:59:41.848 › 12.50%
+
+19:59:41.849 › 🎒 BACKEND REPORTED:  12.50%
+
+19:59:41.850 › 🚧 UPSCAYL_PROGRESS:  12.50%
+
+19:59:42.560 › 16.67%
+
+19:59:42.561 › 🎒 BACKEND REPORTED:  16.67%
+
+19:59:42.562 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+19:59:43.272 › 20.83%
+
+19:59:43.274 › 🎒 BACKEND REPORTED:  20.83%
+
+19:59:43.274 › 🚧 UPSCAYL_PROGRESS:  20.83%
+
+19:59:43.993 › 25.00%
+
+19:59:43.994 › 🎒 BACKEND REPORTED:  25.00%
+
+19:59:43.995 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+19:59:44.708 › 29.17%
+
+19:59:44.710 › 🎒 BACKEND REPORTED:  29.17%
+
+19:59:44.711 › 🚧 UPSCAYL_PROGRESS:  29.17%
+
+19:59:45.425 › 33.33%
+
+19:59:45.426 › 🎒 BACKEND REPORTED:  33.33%
+
+19:59:45.428 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+19:59:46.141 › 37.50%
+
+19:59:46.142 › 🎒 BACKEND REPORTED:  37.50%
+
+19:59:46.143 › 🚧 UPSCAYL_PROGRESS:  37.50%
+
+19:59:46.857 › 41.67%
+
+19:59:46.858 › 🎒 BACKEND REPORTED:  41.67%
+
+19:59:46.859 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+19:59:47.575 › 45.83%
+
+19:59:47.576 › 🎒 BACKEND REPORTED:  45.83%
+
+19:59:47.577 › 🚧 UPSCAYL_PROGRESS:  45.83%
+
+19:59:48.298 › 50.00%
+
+19:59:48.299 › 🎒 BACKEND REPORTED:  50.00%
+
+19:59:48.299 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+19:59:49.013 › 54.17%
+
+19:59:49.014 › 🎒 BACKEND REPORTED:  54.17%
+
+19:59:49.015 › 🚧 UPSCAYL_PROGRESS:  54.17%
+
+19:59:49.733 › 58.33%
+
+19:59:49.734 › 🎒 BACKEND REPORTED:  58.33%
+
+19:59:49.735 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+19:59:50.453 › 62.50%
+
+19:59:50.454 › 🎒 BACKEND REPORTED:  62.50%
+
+19:59:50.456 › 🚧 UPSCAYL_PROGRESS:  62.50%
+
+19:59:51.174 › 66.67%
+
+19:59:51.175 › 🎒 BACKEND REPORTED:  66.67%
+
+19:59:51.176 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+19:59:51.893 › 70.83%
+
+19:59:51.894 › 🎒 BACKEND REPORTED:  70.83%
+
+19:59:51.895 › 🚧 UPSCAYL_PROGRESS:  70.83%
+
+19:59:52.620 › 75.00%
+
+19:59:52.621 › 🎒 BACKEND REPORTED:  75.00%
+
+19:59:52.622 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+19:59:53.341 › 79.17%
+
+19:59:53.342 › 🎒 BACKEND REPORTED:  79.17%
+
+19:59:53.343 › 🚧 UPSCAYL_PROGRESS:  79.17%
+
+19:59:54.062 › 83.33%
+
+19:59:54.063 › 🎒 BACKEND REPORTED:  83.33%
+
+19:59:54.064 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+19:59:54.784 › 87.50%
+
+19:59:54.785 › 🎒 BACKEND REPORTED:  87.50%
+
+19:59:54.786 › 🚧 UPSCAYL_PROGRESS:  87.50%
+
+19:59:55.508 › 91.67%
+
+19:59:55.509 › 🎒 BACKEND REPORTED:  91.67%
+
+19:59:55.510 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+19:59:56.232 › 95.83%
+
+19:59:56.233 › 🎒 BACKEND REPORTED:  95.83%
+
+19:59:56.234 › 🚧 UPSCAYL_PROGRESS:  95.83%
+
+19:59:56.238 › 🏞️ Resizing image according to output scale
+
+19:59:56.239 › 🎒 BACKEND REPORTED:  🏞️ Resizing image according to output scale
+
+19:59:56.240 › 🚧 UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+19:59:56.294 › 🏞️ Scaled image from 1200x800 to 3600x2400
+
+19:59:56.295 › 🎒 BACKEND REPORTED:  🏞️ Scaled image from 1200x800 to 3600x2400
+
+19:59:56.296 › 🚧 UPSCAYL_PROGRESS:  🏞️ Scaled image from 1200x800 to 3600x2400
+
+19:59:57.638 › 100.00%
+
+🙌 Upscayled Successfully!
+
+19:59:57.640 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:59:57.642 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+19:59:57.912 › 💯 Done upscaling
+19:59:57.917 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+19:59:57.918 › upscaledImagePath:  /home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png
+19:59:57.919 › 💯 UPSCAYL_DONE:  /home/archu5er/wallpapers/purple_upscayl_3x_upscayl-standard-4x.png
+20:00:03.462 › 🔄 Resetting image paths
+[145575:0905/200003.478582:ERROR:browser_main_loop.cc(275)] Gtk: gtk_file_chooser_widget_set_current_name: assertion 'priv->action == GTK_FILE_CHOOSER_ACTION_SAVE || priv->action == GTK_FILE_CHOOSER_ACTION_CREATE_FOLDER' failed
+20:00:05.841 › 🖼️ Updating Image Path:  /home/archu5er/Pictures/red.jpg
+20:00:05.841 › 📄 Selected File Path:  /home/archu5er/Pictures/red.jpg
+20:00:05.843 › 🎒 BACKEND REPORTED:  🖼️ Updating Image Path:  /home/archu5er/Pictures/red.jpg
+20:00:05.843 › 🖼 Selected Image Path:  /home/archu5er/Pictures/red.jpg
+20:00:05.844 › 📁 Selected Image Directory:  /home/archu5er/Pictures
+20:00:05.844 › 🖼 imagePath:  /home/archu5er/Pictures/red.jpg
+20:00:05.844 › 🔤 Extension:  jpg
+20:00:05.848 › 🎒 BACKEND REPORTED:  📄 Selected File Path:  /home/archu5er/Pictures/red.jpg
+20:00:08.269 › 📁 Updating Folder Path:  /home/archu5er/wallpapers
+20:00:08.269 › 📁 Selected Folder Path:  /home/archu5er/wallpapers
+20:00:08.273 › 🎒 BACKEND REPORTED:  📁 Updating Folder Path:  /home/archu5er/wallpapers
+20:00:08.273 › 🗂 Setting Output Path:  /home/archu5er/wallpapers
+20:00:08.292 › 🎒 BACKEND REPORTED:  📁 Selected Folder Path:  /home/archu5er/wallpapers
+(node:145671) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 Clipboard Image saved successfully listeners added to [EventEmitter]. Use emitter.setMaxListeners() to increase limit
+(Use `exe --trace-warnings ...` to show where the warning was created)
+(node:145671) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 Clipboard Image save failed listeners added to [EventEmitter]. Use emitter.setMaxListeners() to increase limit
+20:00:11.364 › 🔄 Resetting Upscaled Image Path
+20:00:11.364 › ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"red.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png","fileName":"red","scale":"5","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+20:00:11.364 › 📢 Upscayl Command:  [
+  '-i',
+  '/home/archu5er/Pictures/red.jpg',
+  '-o',
+  '/home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png',
+  '-s',
+  '5',
+  '-m',
+  '/tmp/.mount_upscaywdY8Ew/resources/models',
+  '-n',
+  'upscayl-standard-4x',
+  '-f',
+  'png',
+  '-c',
+  '0'
+]
+20:00:11.372 › 👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+20:00:11.372 › 🛑 Updating Stopped:  false
+20:00:11.373 › 🏁 UPSCAYL
+20:00:11.375 › 🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+20:00:11.376 › 🎒 BACKEND REPORTED:  ✅ Upscayl Variables:  {"model":"upscayl-standard-4x","gpuId":null,"saveImageAs":"png","inputDir":"/home/archu5er/Pictures","fileNameWithExt":"red.jpg","outputDir":"/home/archu5er/wallpapers","outFile":"/home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png","fileName":"red","scale":"5","compression":"0","customWidth":"","useCustomWidth":false,"tileSize":null}
+20:00:11.376 › 🎒 BACKEND REPORTED:  📢 Upscayl Command:  -i,/home/archu5er/Pictures/red.jpg,-o,/home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png,-s,5,-m,/tmp/.mount_upscaywdY8Ew/resources/models,-n,upscayl-standard-4x,-f,png,-c,0
+20:00:11.376 › 🎒 BACKEND REPORTED:  👶 Updating Child Processes:  {"binary":"/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","args":["/tmp/.mount_upscaywdY8Ew/resources/bin/upscayl-bin","-i","/home/archu5er/Pictures/blue.jpg","-o","/home/archu5er/wallpapers/blue_upscayl_4x_upscayl-standard-4x.png","-m","/tmp/.mount_upscaywdY8Ew/resources/models","-n","upscayl-standard-4x","-f","png","-c","0"]}
+20:00:11.376 › 🎒 BACKEND REPORTED:  🛑 Updating Stopped:  false
+20:00:11.376 › 🎒 BACKEND REPORTED:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+20:00:11.377 › 🚧 UPSCAYL_PROGRESS:  🚀 Starting Upscayl - Copyright © 2024
+✨ Detected scale x4
+✨ Using the default scale x4
+
+20:00:11.445 › [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+20:00:11.446 › 🎒 BACKEND REPORTED:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+20:00:11.447 › 🚧 UPSCAYL_PROGRESS:  [0 NVIDIA GeForce GTX 1650]  queueC=2[8]  queueG=0[16]  queueT=1[2]
+[0 NVIDIA GeForce GTX 1650]  bugsbn1=0  bugbilz=0  bugcopc=0  bugihfa=0
+[0 NVIDIA GeForce GTX 1650]  fp16-p/s/a=1/1/1  int8-p/s/a=1/1/1
+[0 NVIDIA GeForce GTX 1650]  subgroup=32  basic=1  vote=1  ballot=1  shuffle=1
+
+20:00:14.119 › 0.00%
+
+20:00:14.121 › 🎒 BACKEND REPORTED:  0.00%
+
+20:00:14.123 › 🚧 UPSCAYL_PROGRESS:  0.00%
+
+20:00:14.838 › 8.33%
+
+20:00:14.839 › 🎒 BACKEND REPORTED:  8.33%
+
+20:00:14.841 › 🚧 UPSCAYL_PROGRESS:  8.33%
+
+20:00:15.554 › 16.67%
+
+20:00:15.556 › 🎒 BACKEND REPORTED:  16.67%
+
+20:00:15.556 › 🚧 UPSCAYL_PROGRESS:  16.67%
+
+20:00:16.118 › 25.00%
+
+20:00:16.119 › 🎒 BACKEND REPORTED:  25.00%
+
+20:00:16.120 › 🚧 UPSCAYL_PROGRESS:  25.00%
+
+20:00:16.843 › 33.33%
+
+20:00:16.844 › 🎒 BACKEND REPORTED:  33.33%
+
+20:00:16.846 › 🚧 UPSCAYL_PROGRESS:  33.33%
+
+20:00:17.562 › 41.67%
+
+20:00:17.563 › 🎒 BACKEND REPORTED:  41.67%
+
+20:00:17.563 › 🚧 UPSCAYL_PROGRESS:  41.67%
+
+20:00:18.279 › 50.00%
+
+20:00:18.280 › 🎒 BACKEND REPORTED:  50.00%
+
+20:00:18.281 › 🚧 UPSCAYL_PROGRESS:  50.00%
+
+20:00:18.846 › 58.33%
+
+20:00:18.847 › 🎒 BACKEND REPORTED:  58.33%
+
+20:00:18.848 › 🚧 UPSCAYL_PROGRESS:  58.33%
+
+20:00:19.006 › 66.67%
+
+20:00:19.007 › 🎒 BACKEND REPORTED:  66.67%
+
+20:00:19.008 › 🚧 UPSCAYL_PROGRESS:  66.67%
+
+20:00:19.163 › 75.00%
+
+20:00:19.164 › 🎒 BACKEND REPORTED:  75.00%
+
+20:00:19.165 › 🚧 UPSCAYL_PROGRESS:  75.00%
+
+20:00:19.317 › 83.33%
+
+20:00:19.318 › 🎒 BACKEND REPORTED:  83.33%
+
+20:00:19.320 › 🚧 UPSCAYL_PROGRESS:  83.33%
+
+20:00:19.441 › 91.67%
+
+20:00:19.442 › 🎒 BACKEND REPORTED:  91.67%
+
+20:00:19.443 › 🏞️ Resizing image according to output scale
+
+20:00:19.443 › 🚧 UPSCAYL_PROGRESS:  91.67%
+
+20:00:19.444 › 🎒 BACKEND REPORTED:  🏞️ Resizing image according to output scale
+
+20:00:19.445 › 🚧 UPSCAYL_PROGRESS:  🏞️ Resizing image according to output scale
+
+20:00:19.481 › 🏞️ Scaled image from 750x421 to 3750x2105
+
+20:00:19.482 › 🎒 BACKEND REPORTED:  🏞️ Scaled image from 750x421 to 3750x2105
+
+20:00:19.483 › 🚧 UPSCAYL_PROGRESS:  🏞️ Scaled image from 750x421 to 3750x2105
+
+20:00:20.611 › 100.00%
+
+🙌 Upscayled Successfully!
+
+20:00:20.613 › 🎒 BACKEND REPORTED:  100.00%
+
+🙌 Upscayled Successfully!
+
+20:00:20.614 › 🚧 UPSCAYL_PROGRESS:  100.00%
+
+🙌 Upscayled Successfully!
+
+20:00:20.887 › 💯 Done upscaling
+20:00:20.891 › 🎒 BACKEND REPORTED:  💯 Done upscaling
+20:00:20.891 › upscaledImagePath:  /home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png
+20:00:20.891 › 💯 UPSCAYL_DONE:  /home/archu5er/wallpapers/red_upscayl_5x_upscayl-standard-4x.png

@@ -1,0 +1,28 @@
+{
+    "checksum": "d9f44145afd45f2958c7af51b4bc352c",
+    "wallpaper": "/home/archu5er/wallpapers/wallhaven-6lkdmq_2560x1440.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0a1418",
+        "foreground": "#c1c4c5",
+        "cursor": "#c1c4c5"
+    },
+    "colors": {
+        "color0": "#0a1418",
+        "color1": "#2a3439",
+        "color2": "#36393a",
+        "color3": "#533f35",
+        "color4": "#78503c",
+        "color5": "#945d41",
+        "color6": "#816954",
+        "color7": "#8e9598",
+        "color8": "#59696d",
+        "color9": "#38464C",
+        "color10": "#484D4E",
+        "color11": "#6F5547",
+        "color12": "#A16B50",
+        "color13": "#C67C57",
+        "color14": "#AD8C71",
+        "color15": "#c1c4c5"
+    }
+}

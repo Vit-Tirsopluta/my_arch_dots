@@ -1,0 +1,28 @@
+{
+    "checksum": "46da7d5b0a1445ac81a681bc8ed27364",
+    "wallpaper": "/home/archu5er/Downloads/wallpapers/sapphire.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#0e1522",
+        "foreground": "#c2c4c7",
+        "cursor": "#c2c4c7"
+    },
+    "colors": {
+        "color0": "#0e1522",
+        "color1": "#5f635f",
+        "color2": "#213b6a",
+        "color3": "#26477b",
+        "color4": "#315289",
+        "color5": "#2a5199",
+        "color6": "#426c8f",
+        "color7": "#91949b",
+        "color8": "#5e6472",
+        "color9": "#7F857F",
+        "color10": "#2C4F8E",
+        "color11": "#335FA5",
+        "color12": "#426EB7",
+        "color13": "#396DCD",
+        "color14": "#5991BF",
+        "color15": "#c2c4c7"
+    }
+}

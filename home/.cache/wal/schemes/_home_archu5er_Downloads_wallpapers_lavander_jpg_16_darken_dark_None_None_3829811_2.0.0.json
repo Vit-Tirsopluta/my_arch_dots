@@ -1,0 +1,28 @@
+{
+    "checksum": "616f3d83d16cc3c119200565008efce0",
+    "wallpaper": "/home/archu5er/Downloads/wallpapers/lavander.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#0c0814",
+        "foreground": "#c2c1c4",
+        "cursor": "#c2c1c4"
+    },
+    "colors": {
+        "color0": "#0c0814",
+        "color1": "#440065",
+        "color2": "#4d036d",
+        "color3": "#5a127d",
+        "color4": "#4e2679",
+        "color5": "#5d1984",
+        "color6": "#641b8b",
+        "color7": "#908c97",
+        "color8": "#5f586b",
+        "color9": "#5B0187",
+        "color10": "#670492",
+        "color11": "#7918A7",
+        "color12": "#6833A2",
+        "color13": "#7C22B1",
+        "color14": "#8625BA",
+        "color15": "#c2c1c4"
+    }
+}

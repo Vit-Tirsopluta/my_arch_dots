@@ -1,0 +1,28 @@
+{
+    "checksum": "7dafaa45a75de32c04cb62b961b8d965",
+    "wallpaper": "/home/archu5er/Pictures/dark.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#071111",
+        "foreground": "#c1c3c3",
+        "cursor": "#c1c3c3"
+    },
+    "colors": {
+        "color0": "#071111",
+        "color1": "#525253",
+        "color2": "#79171a",
+        "color3": "#4e6f62",
+        "color4": "#6b6b6b",
+        "color5": "#838383",
+        "color6": "#8d8d90",
+        "color7": "#8b9696",
+        "color8": "#566a6a",
+        "color9": "#6E6E6F",
+        "color10": "#A21F23",
+        "color11": "#699583",
+        "color12": "#8F8F8F",
+        "color13": "#AFAFAF",
+        "color14": "#BDBDC1",
+        "color15": "#c1c3c3"
+    }
+}

@@ -1,0 +1,105 @@
+{
+    "$schema": "https://zed.dev/schema/themes/v0.1.0.json",
+    "name": "pywal",
+    "author": "pywal",
+    "themes": [
+        {
+            "name": "pywal",
+            "appearance": "dark",
+            "style": {
+                "background": "#07111190",
+                "editor.background": "#07111190",
+                "editor.foreground": "#c1c3c3",
+                "text": "#c1c3c3",
+                "text.muted": "#c1c3c370",
+                "text.ignored": "#c1c3c340",
+                "text.placeholder": "#c1c3c350",
+                "ignored": "#c1c3c330",
+                "element.hover": "#c1c3c330",
+                "ghost_element.hover": "#277c2c30",
+                "ghost_element.selected": "#277c2c30",
+                "ghost_element.active": "#277c2c60",
+                "border": "#071111",
+                "editor.highlighted_line.background": "#277c2c10",
+                "editor.active_line.background": "#277c2c10",
+                "panel.background": "#07111190",
+                "title_bar.background": "#07111190",
+                "title_bar.inactive_background": "#07111190",
+                "status_bar.background": "#07111190",
+                "drop_target.background": "#07111190",
+                "elevated_surface.background": "#071111",
+                "toolbar.background": "#07111190",
+                "tab_bar.background": "#07111190",
+                "tab.inactive_background": "#07111190",
+                "tab.active_background": "#277c2c30",
+                "scrollbar.track.background": "transparent",
+                "scrollbar.track.border": "#071111",
+                "scrollbar.thumb.background": "#277c2c",
+                "editor.gutter.background": "#07111190",
+                "terminal.background": "#07111110",
+                "terminal.foreground": "#c1c3c3",
+                "terminal.dim_foreground": "#c1c3c3",
+                "terminal.bright_foreground": "#c1c3c3",
+                "terminal.ansi.black": "#071111",
+                "terminal.ansi.red": "#277c2c",
+                "terminal.ansi.green": "#938744",
+                "terminal.ansi.yellow": "#244e67",
+                "terminal.ansi.blue": "#20877c",
+                "terminal.ansi.magenta": "#767776",
+                "terminal.ansi.cyan": "#99997f",
+                "terminal.ansi.white": "#8b9696",
+                "terminal.ansi.bright_black": "#566a6a",
+                "terminal.ansi.bright_red": "#34A63B",
+                "terminal.ansi.bright_green": "#C4B55B",
+                "terminal.ansi.bright_yellow": "#30698A",
+                "terminal.ansi.bright_blue": "#2BB4A6",
+                "terminal.ansi.bright_magenta": "#9E9F9E",
+                "terminal.ansi.bright_cyan": "#CCCCAA",
+                "terminal.ansi.bright_white": "#c1c3c3",
+                "modified": "#277c2c",
+                "syntax": {
+                    "attribute": {
+                        "color": "#277c2c"
+                    },
+                    "boolean": {
+                      "color": "#938744"
+                    },
+                    "comment": {
+                      "color": "#566a6a"
+                    },
+                    "comment.doc": {
+                      "color": "#566a6a"
+                    },
+                    "constant": {
+                      "color": "#C4B55B"
+                    },
+                    "function": {
+                      "color": "#CCCCAA"
+                    },
+                    "keyword": {
+                      "color": "#20877c"
+                    },
+                    "number": {
+                      "color": "#767776"
+                    },
+                    "operator": {
+                      "color": "#20877c"
+                    },
+                    "string": {
+                      "color": "#277c2c"
+                    },
+                    "variable": {
+                      "color": "#938744"
+                    }
+                },
+                "players": [
+                  {
+                    "cursor": "#277c2c",
+                    "background": "#071111",
+                    "selection": "#277c2c30"
+                  }
+                ]
+            }
+        }
+    ]
+}

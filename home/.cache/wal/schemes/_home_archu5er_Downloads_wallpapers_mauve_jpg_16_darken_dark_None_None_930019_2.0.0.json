@@ -1,0 +1,28 @@
+{
+    "checksum": "9fb5a2f767da6d76d6965466294fd5c3",
+    "wallpaper": "/home/archu5er/Downloads/wallpapers/mauve.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#04040a",
+        "foreground": "#c0c0c1",
+        "cursor": "#c0c0c1"
+    },
+    "colors": {
+        "color0": "#04040a",
+        "color1": "#290381",
+        "color2": "#341585",
+        "color3": "#3a0d99",
+        "color4": "#4b1aab",
+        "color5": "#513ea0",
+        "color6": "#7821bd",
+        "color7": "#898994",
+        "color8": "#535366",
+        "color9": "#3704AD",
+        "color10": "#461CB2",
+        "color11": "#4E12CD",
+        "color12": "#6523E4",
+        "color13": "#6C53D6",
+        "color14": "#A12CFD",
+        "color15": "#c0c0c1"
+    }
+}

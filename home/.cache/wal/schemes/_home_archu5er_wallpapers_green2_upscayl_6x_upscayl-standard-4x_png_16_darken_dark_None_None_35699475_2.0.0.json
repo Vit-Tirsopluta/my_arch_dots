@@ -1,0 +1,28 @@
+{
+    "checksum": "4ea18a4f94a4f346e5c1f2dec67a65a7",
+    "wallpaper": "/home/archu5er/wallpapers/green2_upscayl_6x_upscayl-standard-4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#11250f",
+        "foreground": "#c3c8c3",
+        "cursor": "#c3c8c3"
+    },
+    "colors": {
+        "color0": "#11250f",
+        "color1": "#335a21",
+        "color2": "#3f5935",
+        "color3": "#3c6c27",
+        "color4": "#4f8036",
+        "color5": "#57903b",
+        "color6": "#6fa24e",
+        "color7": "#929c92",
+        "color8": "#60745f",
+        "color9": "#44792D",
+        "color10": "#547747",
+        "color11": "#519034",
+        "color12": "#6AAB49",
+        "color13": "#75C14F",
+        "color14": "#95D968",
+        "color15": "#c3c8c3"
+    }
+}

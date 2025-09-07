@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/home/archu5er/wallpapers/dark_upscayl_4x_upscayl-standard-4x.png"
+let background = "#071111"
+let foreground = "#c1c3c3"
+let cursor     = "#c1c3c3"
+
+" Colors
+let color0  = "#071111"
+let color1  = "#277c2c"
+let color2  = "#938744"
+let color3  = "#244e67"
+let color4  = "#20877c"
+let color5  = "#767776"
+let color6  = "#99997f"
+let color7  = "#8b9696"
+let color8  = "#566a6a"
+let color9  = "#34A63B"
+let color10 = "#C4B55B"
+let color11 = "#30698A"
+let color12 = "#2BB4A6"
+let color13 = "#9E9F9E"
+let color14 = "#CCCCAA"
+let color15 = "#c1c3c3"
