@@ -84,5 +84,6 @@
         "thread": "cpp"
     },
     "C_Cpp.errorSquiggles": "disabled",
-    "cmake.sourceDirectory": "D:/sources/Projects_by_VS_Code/lab6"
+    "cmake.sourceDirectory": "D:/sources/Projects_by_VS_Code/lab6",
+    "java.debug.settings.onBuildFailureProceed": true
 }

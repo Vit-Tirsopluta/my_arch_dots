@@ -1,0 +1,28 @@
+{
+    "checksum": "3f513a55a0fefbac2520513e1cb9f22d",
+    "wallpaper": "/home/archu5er/wallpapers/the_town_4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#091017",
+        "foreground": "#c1c3c5",
+        "cursor": "#c1c3c5"
+    },
+    "colors": {
+        "color0": "#091017",
+        "color1": "#104651",
+        "color2": "#423a33",
+        "color3": "#815a41",
+        "color4": "#085469",
+        "color5": "#2c5573",
+        "color6": "#247888",
+        "color7": "#8d9298",
+        "color8": "#59626d",
+        "color9": "#165E6C",
+        "color10": "#594E44",
+        "color11": "#AC7957",
+        "color12": "#0B708D",
+        "color13": "#3B729A",
+        "color14": "#30A1B6",
+        "color15": "#c1c3c5"
+    }
+}

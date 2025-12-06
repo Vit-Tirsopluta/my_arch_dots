@@ -10,7 +10,7 @@ t.speed(1)
 t.fillcolor("red")
 t.begin_fill()
 
-turtle.tracer(0, 0)  
+turtle.tracer(0, 0)
 
 t.left(50)
 for _ in range(24):  

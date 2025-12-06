@@ -1,0 +1,28 @@
+{
+    "checksum": "be288c99c5d3b8c0f77a2bd2bf0e689f",
+    "wallpaper": "/home/archu5er/wallpapers/balck_n_white_eyes.png",
+    "alpha": "100",
+    "special": {
+        "background": "#190a0a",
+        "foreground": "#c5c1c1",
+        "cursor": "#c5c1c1"
+    },
+    "colors": {
+        "color0": "#190a0a",
+        "color1": "#5f605f",
+        "color2": "#60605f",
+        "color3": "#605f60",
+        "color4": "#5f6060",
+        "color5": "#6c6c6c",
+        "color6": "#777778",
+        "color7": "#988e8e",
+        "color8": "#6e5959",
+        "color9": "#7F807F",
+        "color10": "#80807F",
+        "color11": "#807F80",
+        "color12": "#7F8080",
+        "color13": "#919191",
+        "color14": "#9F9FA0",
+        "color15": "#c5c1c1"
+    }
+}

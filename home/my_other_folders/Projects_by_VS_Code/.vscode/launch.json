@@ -1,79 +1,207 @@
 {
-	"preLaunchTask": "build",
-	"version": "0.2.0",
-	"configurations": [
-		{
-			"name": "(gdb) Launch",
-			"type": "cppdbg",
-			"request": "launch",
-			"program": "${fileDirname}/${fileBasenameNoExtension}.exe",
-			"args": [],
-			"stopAtEntry": true,
-			"cwd": "${fileDirname}",
-			"environment": [],
-			"externalConsole": true,
-			"MIMode": "gdb",
-			"miDebuggerPath": "/mingw64/bin/gdb.exe",
-			"setupCommands": [
-				{
-					"description": "Enable pretty-printing for gdb",
-					"text": "-enable-pretty-printing",
-					"ignoreFailures": true
-				},
-				{
-					"description": "Set Disassembly Flavor to Intel",
-					"text": "-gdb-set disassembly-flavor intel",
-					"ignoreFailures": true
-				}
-			]
-		},
-		{
-			"name": "C++ Launch",
-			"type": "cppdbg",
-			"request": "launch",
-			"program": "${fileDirname}/${fileBasenameNoExtension}.exe",
-			"args": [],
-			"stopAtEntry": false,
-			"cwd": "${workspaceFolder}",
-			"environment": [],
-			"externalConsole": true,
-			"MIMode": "gdb",
-			"miDebuggerPath": "C:/MinGW64/bin/gdb.exe",
-			"setupCommands": [
-				{
-					"description": "Enable pretty-printing for gdb",
-					"text": "-enable-pretty-printing",
-					"ignoreFailures": true
-				}
-			],
-			"stopAtConnect": false
-		}
-	]
-}
-
-/* {
-  "version": "0.2.0",
-  "configurations": [
-    {
-      "name": "Run main",
-      "type": "cppdbg",
-      "request": "launch",
-      "program": "${workspaceFolder}/main",
-      "args": [],
-      "stopAtEntry": false,
-      "cwd": "${workspaceFolder}",
-      "environment": [],
-      "externalConsole": false,
-      "MIMode": "gdb",
-      "setupCommands": [
+    "version": "0.2.0",
+    "configurations": [
         {
-          "description": "Enable pretty-printing for gdb",
-          "text": "-enable-pretty-printing",
-          "ignoreFailures": true
+            "type": "java",
+            "name": "lab13",
+            "request": "launch",
+            "mainClass": "lab13.lab13",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab12",
+            "request": "launch",
+            "mainClass": "lab12.lab12",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "KeyWindow",
+            "request": "launch",
+            "mainClass": "lab11.KeyWindow",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Lab10_Method2",
+            "request": "launch",
+            "mainClass": "lab10.Lab10_Method2",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Lab11_Var10",
+            "request": "launch",
+            "mainClass": "lab11.Lab11_Var10",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab11",
+            "request": "launch",
+            "mainClass": "lab11.lab11",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "EventWindow",
+            "request": "launch",
+            "mainClass": "lab11.EventWindow",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab10",
+            "request": "launch",
+            "mainClass": "lab10.lab10",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example4_Printpotik",
+            "request": "launch",
+            "mainClass": "lab9.Example4_Printpotik",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example3_Povpotik",
+            "request": "launch",
+            "mainClass": "lab9.Example3_Povpotik",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example1",
+            "request": "launch",
+            "mainClass": "lab9.Example1",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example2_Typpotik",
+            "request": "launch",
+            "mainClass": "lab9.Example2_Typpotik",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example5_Outputbyte",
+            "request": "launch",
+            "mainClass": "lab8.Example5_Outputbyte",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab3_interface",
+            "request": "launch",
+            "mainClass": "lab3.lab3_interface",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab9",
+            "request": "launch",
+            "mainClass": "lab9.lab9",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab4",
+            "request": "launch",
+            "mainClass": "lab4.lab4",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example4_Outputchar",
+            "request": "launch",
+            "mainClass": "lab8.Example4_Outputchar",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example3_Inputbyte",
+            "request": "launch",
+            "mainClass": "lab8.Example3_Inputbyte",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example2_Inputchar",
+            "request": "launch",
+            "mainClass": "lab8.Example2_Inputchar",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example6_Potik",
+            "request": "launch",
+            "mainClass": "lab8.Example6_Potik",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "Example1_Systemin",
+            "request": "launch",
+            "mainClass": "lab8.Example1_Systemin",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab8",
+            "request": "launch",
+            "mainClass": "lab8.lab8",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab7",
+            "request": "launch",
+            "mainClass": "lab7.lab7",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab6",
+            "request": "launch",
+            "mainClass": "lab6.lab6",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "lab5",
+            "request": "launch",
+            "mainClass": "lab5.lab5",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "type": "java",
+            "name": "training",
+            "request": "launch",
+            "mainClass": "training.training",
+            "projectName": "Projects_by_VS_Code_9fa50cb"
+        },
+        {
+            "name": "C++ Launch (Linux)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "console": "integratedTerminal",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
         }
-      ],
-      "preLaunchTask": "Build C++",
-      "miDebuggerPath": "/usr/bin/gdb"
-    }
-  ]
-}  */
+    ]
+}

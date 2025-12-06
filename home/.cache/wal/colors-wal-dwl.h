@@ -4,10 +4,10 @@
                         ((hex >> 8) & 0xFF) / 255.0f, \
                         (hex & 0xFF) / 255.0f }
 
-static const float rootcolor[]             = COLOR(0x071111ff);
+static const float rootcolor[]             = COLOR(0x0e060eff);
 static uint32_t colors[][3]                = {
 	/*               fg          bg          border    */
-	[SchemeNorm] = { 0xc1c3c3ff, 0x071111ff, 0x566a6aff },
-	[SchemeSel]  = { 0xc1c3c3ff, 0x938744ff, 0x277c2cff },
-	[SchemeUrg]  = { 0xc1c3c3ff, 0x277c2cff, 0x938744ff },
+	[SchemeNorm] = { 0xc2c0c2ff, 0x0e060eff, 0x695569ff },
+	[SchemeSel]  = { 0xc2c0c2ff, 0x6b6a6bff, 0x605f60ff },
+	[SchemeUrg]  = { 0xc2c0c2ff, 0x605f60ff, 0x6b6a6bff },
 };

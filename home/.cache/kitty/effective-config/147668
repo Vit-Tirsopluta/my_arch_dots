@@ -1,0 +1,46 @@
+foreground         #c2c0c2
+background         #0e060e
+background_opacity 1.0
+cursor             #c2c0c2
+active_tab_foreground     #0e060e
+active_tab_background     #c2c0c2
+inactive_tab_foreground   #c2c0c2
+inactive_tab_background   #0e060e
+active_border_color   #c2c0c2
+inactive_border_color #0e060e
+bell_border_color     #605f60
+color0       #0e060e
+color8       #695569
+color1       #605f60
+color9       #807F81
+color2       #6b6a6b
+color10      #8F8E8F
+color3       #787778
+color11      #A09FA0
+color4       #848484
+color12      #B0B0B0
+color5       #8f8f90
+color13      #BFBFC0
+color6       #9b9b9b
+color14      #CFCFCF
+color7       #958a95
+color15      #c2c0c2
+font_family Caskaydia Cove Nerd Font
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+cursor_trail 1
+font_size 14.0
+initial_window_width 95c
+initial_window_height 35c
+enable_audio_bell no
+window_padding_width 5
+window_margin_width 5
+window_border_width 2px
+active_border_color #3d3d3d
+inactive_border_color #90D0E7
+enabled_layouts Tall, *
+map kitty_mod+j third_window
+map kitty_mod+l second_window
+map kitty_mod+h first_window
+map ctrl+shift+[ next_window

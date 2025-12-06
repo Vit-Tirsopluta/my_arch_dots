@@ -1,0 +1,87 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "mkr1_2",
+      "request": "launch",
+      "mainClass": "mkr1_2",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "mkr1",
+      "request": "launch",
+      "mainClass": "mkr1",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "training",
+      "request": "launch",
+      "mainClass": "training.training",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab3_interface_test",
+      "request": "launch",
+      "mainClass": "lab3_interface_test",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab3_interface",
+      "request": "launch",
+      "mainClass": "lab3_interface",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab3_abstract",
+      "request": "launch",
+      "mainClass": "lab3_abstract",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab3",
+      "request": "launch",
+      "mainClass": "lab3",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab1",
+      "request": "launch",
+      "mainClass": "lab1",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "type": "java",
+      "name": "lab2",
+      "request": "launch",
+      "mainClass": "lab2",
+      "projectName": "my_other_folders_e151192e"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": false,
+      "cwd": "/home/archu5er/my_other_folders/Projects_by_VS_Code/ООП/lab1",
+      "program": "/home/archu5er/my_other_folders/Projects_by_VS_Code/ООП/lab1/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

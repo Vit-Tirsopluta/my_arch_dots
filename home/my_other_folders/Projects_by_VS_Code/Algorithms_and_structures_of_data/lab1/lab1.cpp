@@ -37,7 +37,7 @@ float FirstTask(){
             max = arr[i];
             max_num = i+1;
         }
-    }   
+    }
     cout << "\nМінімальний елемент масиву під порядковим номером " << min_num << " = " << min << endl;
     cout << "\nМаксимальний елемент масиву під порядковим номером " << max_num << " = " << max << endl;
     return 0;

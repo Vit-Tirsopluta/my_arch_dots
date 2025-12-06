@@ -1,0 +1,84 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.8 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.8">
+  <diagram name="Сторінка-1" id="I0OIqLg6ugCHUNX5T856">
+    <mxGraphModel dx="1290" dy="669" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="iE2rPY3uf_w41TVnG6eA-1" target="iE2rPY3uf_w41TVnG6eA-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-1" value="Початок" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="371" y="40" width="86" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="iE2rPY3uf_w41TVnG6eA-2" target="iE2rPY3uf_w41TVnG6eA-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-2" value="&amp;nbsp; оголошення n, k, sum, product" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="354" y="100" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="iE2rPY3uf_w41TVnG6eA-5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-5" value="n = 0;&lt;div&gt;sum = 0;&lt;/div&gt;&lt;div&gt;product = 1;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="371" y="170" width="86" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="iE2rPY3uf_w41TVnG6eA-8" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="413.28571428571445" y="309.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-8" value="Введення n" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="365" y="250" width="97" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="iE2rPY3uf_w41TVnG6eA-9" target="iE2rPY3uf_w41TVnG6eA-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-9" value="k=1; n; k+1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="310" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="iE2rPY3uf_w41TVnG6eA-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="459.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-11" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;sum = sum +&lt;/font&gt;&amp;nbsp;&lt;img style=&quot;background-color: initial;&quot; alt=&quot;&quot; src=&quot;data:image/png;base64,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&quot;&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="321" y="370" width="186" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-14" value="product = product *&amp;nbsp;&lt;img alt=&quot;&quot; src=&quot;data:image/png;base64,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&quot;&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="310" y="460" width="206" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="iE2rPY3uf_w41TVnG6eA-24" target="iE2rPY3uf_w41TVnG6eA-25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-24" value="Виведення sum, product" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="347" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="iE2rPY3uf_w41TVnG6eA-25" value="Кіне&lt;span style=&quot;background-color: initial;&quot;&gt;ць&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="371" y="630" width="68" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VpYFDoGOo5Ss_-qNfCx3-1" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="iE2rPY3uf_w41TVnG6eA-14" target="iE2rPY3uf_w41TVnG6eA-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="290" y="490" />
+              <mxPoint x="290" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VpYFDoGOo5Ss_-qNfCx3-2" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="iE2rPY3uf_w41TVnG6eA-9" target="iE2rPY3uf_w41TVnG6eA-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="540" y="330" />
+              <mxPoint x="540" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

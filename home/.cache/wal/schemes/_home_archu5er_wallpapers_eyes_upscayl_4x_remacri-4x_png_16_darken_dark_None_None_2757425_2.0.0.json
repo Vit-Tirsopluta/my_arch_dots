@@ -1,0 +1,28 @@
+{
+    "checksum": "d338936508664c975890576b0b8b0e0e",
+    "wallpaper": "/home/archu5er/wallpapers/eyes_upscayl_4x_remacri-4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#251910",
+        "foreground": "#c8c5c3",
+        "cursor": "#c8c5c3"
+    },
+    "colors": {
+        "color0": "#251910",
+        "color1": "#6f615c",
+        "color2": "#866757",
+        "color3": "#946f5c",
+        "color4": "#565c64",
+        "color5": "#877067",
+        "color6": "#957364",
+        "color7": "#9c9692",
+        "color8": "#74685f",
+        "color9": "#94827B",
+        "color10": "#B38A75",
+        "color11": "#C6947B",
+        "color12": "#737B86",
+        "color13": "#B4968A",
+        "color14": "#C79A86",
+        "color15": "#c8c5c3"
+    }
+}

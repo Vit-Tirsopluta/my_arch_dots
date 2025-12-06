@@ -1,0 +1,28 @@
+{
+    "checksum": "840917a3c25c869196aadce5a647b3e1",
+    "wallpaper": "/home/archu5er/wallpapers/eyes_upscayl_6x_ultrasharp-4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#22190f",
+        "foreground": "#c7c5c3",
+        "cursor": "#c7c5c3"
+    },
+    "colors": {
+        "color0": "#22190f",
+        "color1": "#70625a",
+        "color2": "#876654",
+        "color3": "#956f5a",
+        "color4": "#9b785e",
+        "color5": "#566670",
+        "color6": "#7e7873",
+        "color7": "#9c9791",
+        "color8": "#73685e",
+        "color9": "#968379",
+        "color10": "#B58971",
+        "color11": "#C79479",
+        "color12": "#CFA07E",
+        "color13": "#738896",
+        "color14": "#A9A09A",
+        "color15": "#c7c5c3"
+    }
+}

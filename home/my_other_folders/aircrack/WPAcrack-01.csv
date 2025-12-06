@@ -1,0 +1,10 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+40:3F:8C:7C:1F:22, 2025-08-20 19:56:35, 2025-08-20 19:57:30,  1, 195, WPA2, CCMP, PSK, -38,      542,     1696,   0.  0.  0.  0,  12, TP-Link_1F22, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+F8:42:88:20:C5:41, 2025-08-20 19:56:36, 2025-08-20 19:57:23, -12,     1239, 40:3F:8C:7C:1F:22,
+FE:F9:31:2F:76:F6, 2025-08-20 19:56:38, 2025-08-20 19:57:27, -92,       69, 40:3F:8C:7C:1F:22,
+4A:47:97:15:4F:6B, 2025-08-20 19:56:41, 2025-08-20 19:57:29, -88,       55, 40:3F:8C:7C:1F:22,
+22:62:81:46:78:14, 2025-08-20 19:57:05, 2025-08-20 19:57:24, -25,      633, 40:3F:8C:7C:1F:22,TP-Link_1F22
+

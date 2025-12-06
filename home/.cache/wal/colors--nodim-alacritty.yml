@@ -1,8 +1,8 @@
 colors:
 
   primary:
-    background: "#071111"
-    foreground: "#c1c3c3"
+    background: "#0e060e"
+    foreground: "#c2c0c2"
 
   cursor:
     text: CellBackground
@@ -14,8 +14,8 @@ colors:
 
   search:
     matches:
-      foreground: '#071111'
-      background: '#c1c3c3'
+      foreground: '#0e060e'
+      background: '#c2c0c2'
     focused_match:
       foreground: CellBackground
       background: CellForeground
@@ -25,29 +25,29 @@ colors:
     background: None
 
   footer_bar:
-    foreground: '#566a6a'
-    background: '#8b9696'
+    foreground: '#695569'
+    background: '#958a95'
 
   selection:
     text: CellBackground
     background: CellForeground
 
   normal:
-    black: "#071111"
-    red: "#277c2c"
-    green: "#938744"
-    yellow: "#244e67"
-    blue: "#20877c"
-    magenta: "#767776"
-    cyan: "#99997f"
-    white: "#8b9696"
+    black: "#0e060e"
+    red: "#605f60"
+    green: "#6b6a6b"
+    yellow: "#787778"
+    blue: "#848484"
+    magenta: "#8f8f90"
+    cyan: "#9b9b9b"
+    white: "#958a95"
 
   bright:
-    black: "#566a6a"
-    red: "#34A63B"
-    green: "#C4B55B"
-    yellow: "#30698A"
-    blue: "#2BB4A6"
-    magenta: "#9E9F9E"
-    cyan: "#CCCCAA"
-    white: "#c1c3c3"
+    black: "#695569"
+    red: "#807F81"
+    green: "#8F8E8F"
+    yellow: "#A09FA0"
+    blue: "#B0B0B0"
+    magenta: "#BFBFC0"
+    cyan: "#CFCFCF"
+    white: "#c2c0c2"

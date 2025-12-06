@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "406U5hv2EQ4=",
+  "success": true,
+  "projectFilePath": "/home/archu5er/my_other_folders/Projects_by_VS_Code/C_sharp/C_sharp.csproj",
+  "expectedPackageFiles": [
+    "/home/archu5er/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.9/microsoft.aspnetcore.app.ref.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

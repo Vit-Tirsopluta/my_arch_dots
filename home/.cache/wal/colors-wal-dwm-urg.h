@@ -1,14 +1,14 @@
-static const char norm_fg[] = "#c1c3c3";
-static const char norm_bg[] = "#071111";
-static const char norm_border[] = "#566a6a";
+static const char norm_fg[] = "#c2c0c2";
+static const char norm_bg[] = "#0e060e";
+static const char norm_border[] = "#695569";
 
-static const char sel_fg[] = "#c1c3c3";
-static const char sel_bg[] = "#938744";
-static const char sel_border[] = "#c1c3c3";
+static const char sel_fg[] = "#c2c0c2";
+static const char sel_bg[] = "#6b6a6b";
+static const char sel_border[] = "#c2c0c2";
 
-static const char urg_fg[] = "#c1c3c3";
-static const char urg_bg[] = "#277c2c";
-static const char urg_border[] = "#277c2c";
+static const char urg_fg[] = "#c2c0c2";
+static const char urg_bg[] = "#605f60";
+static const char urg_border[] = "#605f60";
 
 static const char *colors[][3]      = {
     /*               fg           bg         border                         */

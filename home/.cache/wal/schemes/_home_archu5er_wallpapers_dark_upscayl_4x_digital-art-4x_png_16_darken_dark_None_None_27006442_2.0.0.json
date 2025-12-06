@@ -1,0 +1,28 @@
+{
+    "checksum": "a23c72fa6bbb23f44ea43697bf18540e",
+    "wallpaper": "/home/archu5er/wallpapers/dark_upscayl_4x_digital-art-4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#081113",
+        "foreground": "#c1c3c4",
+        "cursor": "#c1c3c4"
+    },
+    "colors": {
+        "color0": "#081113",
+        "color1": "#444b51",
+        "color2": "#545b63",
+        "color3": "#5b636a",
+        "color4": "#797b7f",
+        "color5": "#8d8e91",
+        "color6": "#9c9c9c",
+        "color7": "#8c9496",
+        "color8": "#57686b",
+        "color9": "#5B656D",
+        "color10": "#707A84",
+        "color11": "#7A858E",
+        "color12": "#A2A5AA",
+        "color13": "#BDBEC2",
+        "color14": "#D0D0D1",
+        "color15": "#c1c3c4"
+    }
+}

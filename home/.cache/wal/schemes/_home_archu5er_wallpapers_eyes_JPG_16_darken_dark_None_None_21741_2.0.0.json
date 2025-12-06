@@ -1,0 +1,28 @@
+{
+    "checksum": "71028aceff4848a84233b51ad9f98fea",
+    "wallpaper": "/home/archu5er/wallpapers/eyes.JPG",
+    "alpha": "100",
+    "special": {
+        "background": "#1f1610",
+        "foreground": "#c7c4c3",
+        "cursor": "#c7c4c3"
+    },
+    "colors": {
+        "color0": "#1f1610",
+        "color1": "#6f625d",
+        "color2": "#876655",
+        "color3": "#936f5b",
+        "color4": "#625d62",
+        "color5": "#7f7571",
+        "color6": "#957463",
+        "color7": "#9b9591",
+        "color8": "#72655d",
+        "color9": "#95837C",
+        "color10": "#B58972",
+        "color11": "#C5947A",
+        "color12": "#837D83",
+        "color13": "#AA9C97",
+        "color14": "#C79B85",
+        "color15": "#c7c4c3"
+    }
+}

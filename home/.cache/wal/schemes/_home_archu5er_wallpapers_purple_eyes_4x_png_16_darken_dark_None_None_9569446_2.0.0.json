@@ -1,0 +1,28 @@
+{
+    "checksum": "0e031b4cf4af7f7795775dd95c192200",
+    "wallpaper": "/home/archu5er/wallpapers/purple_eyes_4x.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0d0b1b",
+        "foreground": "#c2c2c6",
+        "cursor": "#c2c2c6"
+    },
+    "colors": {
+        "color0": "#0d0b1b",
+        "color1": "#5d5190",
+        "color2": "#60528e",
+        "color3": "#68599b",
+        "color4": "#705fa8",
+        "color5": "#7060a7",
+        "color6": "#7463ac",
+        "color7": "#908f99",
+        "color8": "#5c5a6f",
+        "color9": "#7C6DC0",
+        "color10": "#806EBE",
+        "color11": "#8B77CF",
+        "color12": "#967FE1",
+        "color13": "#9681DF",
+        "color14": "#9B84E6",
+        "color15": "#c2c2c6"
+    }
+}

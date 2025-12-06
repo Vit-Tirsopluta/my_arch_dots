@@ -15,7 +15,7 @@ int main() {
         y = (pow(tan(i - a),2) + sqrt(log(i)))/exp(-b * i);
         cout << "y = " << y << endl;
     }
-     
+    
     cout << "\n";
 
     float T[15];
