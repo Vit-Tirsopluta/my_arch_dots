@@ -72,4 +72,7 @@ sudo pacman -Sy nvidia nvidia-utils cuda
 sudo pacman -Sy stow
 sudo pacman -Sy --needed wireplumber libgtop bluez bluez-utils btop networkmanager dart-Syass wl-clipboard brightnessctl swww python upower pacman-contrib power-profiles-daemon gvfs gtksourceview3 libsoup3
 sudo pacman -Sy wine
+sudo pacman -Sy r
 sudo pacman -Suy
+sudo pacman -S mysql-workbench
+

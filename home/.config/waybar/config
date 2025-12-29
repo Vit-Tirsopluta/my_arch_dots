@@ -16,7 +16,7 @@
   
   "clock": {
     "format": "{:%I:%M %p} ",
-    "interval": 1,   
+    "interval": 1,
     "tooltip-format": "<tt>{calendar}</tt>",
     "calendar": {
       "format": {
@@ -46,7 +46,7 @@
     "format": "{}",
     "exec": "~/my_other_folders/scripts/usage.sh",
     "interval": 1,
-    "return-type": "plain",
+    "return-type": "json",
     "tooltip": true,
     "on-click": "kitty -e bpytop",
     "on-click-right": "baobab"
@@ -85,7 +85,7 @@
       "transition-left-to-right": true,
       "click-to-reveal": true
     },
-    "modules": ["custom/expand", "tray", "custom/colorpicker", "power-profiles-daemon", "bluetooth", "custom/separator"]
+    "modules": ["custom/expand", "tray", "custom/keybinds", "custom/colorpicker", "power-profiles-daemon", "bluetooth", "custom/separator"]
   },
 
   "bluetooth": {
@@ -100,6 +100,13 @@
     "tooltip-format-enumerate-connected": "{device_alias}\n{device_address}",
     "tooltip-format-enumerate-connected-battery": "{device_alias}\n{device_address}\n{device_battery_percentage}%",
     "on-click-right": "blueman-manager"
+  },
+
+  "custom/keybinds": {
+    "format": "",
+    "tooltip-format": "Show hints",
+    "on-click": "~/.config/waybar/scripts/keybinds_hint.sh",
+    "interval": "once"
   },
 
   "custom/expand": {
@@ -138,7 +145,7 @@
     "tooltip-format-disconnected": "Error",
     "tooltip-format-wifi": "{essid} ({signalStrength}%)",
     "tooltip-format-ethernet": "{ifname}",
-    "on-click": "nm-connection-editor"
+    "on-click": "iwgtk"
   },
 
   "privacy": {

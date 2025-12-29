@@ -1,21 +1,20 @@
 #!/bin/bash
 
-# Список процесів, які хочеш вбити
+# List of apps you'd like to kill
 apps=(
   "brave"
   "spotify"
   "discord"
   "obsidian"
-  "telegram-desktop"
   "code"
   "tty-clock"
   "pipes.sh"
   "bpytop"
   "kitty"
-  "cmatrix"
   "Telegram"
   "pavucontrol"
-  "thunar"
+  "Thunar"
+  "Code"
 )
 
 for app in "${apps[@]}"; do

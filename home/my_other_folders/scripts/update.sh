@@ -14,4 +14,4 @@ else
 fi
 
 echo "Preparing updates..."
-yay -Syu
+

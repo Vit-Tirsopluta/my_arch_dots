@@ -34,6 +34,11 @@
       "keyColor": "green"
     },
     {
+      "type":"uptime",
+      "key": "  󰍹 uptime",
+      "keyColor": "green"
+    },
+    {
       "type": "wm",
       "key": "   WM",
       "keyColor": "yellow"

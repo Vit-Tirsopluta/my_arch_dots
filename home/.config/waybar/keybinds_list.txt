@@ -1,0 +1,34 @@
+  Системні та Програми
+WIN + T             Terminal (Kitty)
+WIN + B             Browser (Brave)
+WIN + E             File Manager (Thunar)
+WIN + C             VS Code
+WIN + S             Spotify
+WIN + A             AyuGram
+ALT + O             Obsidian
+ALT + A             App Menu
+WIN + O             Emoji Picker
+
+Build & Actions
+WIN + W             Wallpaper Changer
+WIN + L             Lock Screen
+WIN + SHIFT + S     Capture Screen script
+WIN + H             Clipboard History
+WIN + SHIFT + H     Clear Clipboard
+
+  Керування вікнами
+WIN + Q             Close Active Window
+WIN + F             Fullscreen
+ALT + F             Toggle Floating
+ALT + S             Toggle Split
+WIN + ←/→/↑/↓       Move Focus
+WIN + Left Click    Move Window
+WIN + Right Click   Resize Window
+
+  Воркспейси
+ALT + [0-9]         Go to Workspace
+WIN + [0-9]         Move Window to Workspace
+
+  Система
+WIN + K             Refresh Waybar/Panel
+WIN + M             Exit Hyprland
